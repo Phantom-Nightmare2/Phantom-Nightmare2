@@ -152,7 +152,7 @@
 
 ## ❄️ DEVELOPMENT RECORDS
 
-- [AI Agent Code Tests — AI-Integration-Test](https://github.com/Phantom-Nightmare2/AI-Integration-Test)
+- [AI Agent Code Tests — AI-Integration-Test](https://github.com/Phantom-Nightmare2/AI-Integration-Test)　|　[AI Agent List — AI-Agent-List-](https://github.com/Phantom-Nightmare2/AI-Agent-List-)
 
 ---
 
