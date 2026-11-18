@@ -63,7 +63,10 @@
       <a href="https://apps.microsoft.com/detail/9NM0CFW5QVC1?hl=neutral&amp;gl=JP&amp;ocid=pdpshare"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft Store" width="175" /></a><br>
       <a href="https://apps.microsoft.com/detail/9NM0CFW5QVC1?hl=neutral&amp;gl=JP&amp;ocid=pdpshare"><img src="https://img.shields.io/badge/Party__Stamp__Maker-0078D4?style=for-the-badge" alt="Party_Stamp_Maker" /></a>
     </td>
-    <td align="center" valign="top" width="25%"></td>
+    <td align="center" valign="top" width="25%">
+      <a href="https://apps.microsoft.com/detail/9NQH5P9P0J7W?hl=neutral&amp;gl=JP&amp;ocid=pdpshare"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft Store" width="175" /></a><br>
+      <a href="https://apps.microsoft.com/detail/9NQH5P9P0J7W?hl=neutral&amp;gl=JP&amp;ocid=pdpshare"><img src="https://img.shields.io/badge/Crystal__CAD-0078D4?style=for-the-badge" alt="Crystal_CAD" /></a>
+    </td>
     <td align="center" valign="top" width="25%"></td>
     <td align="center" valign="top" width="25%"></td>
   </tr>
