@@ -19,7 +19,7 @@
   </tr>
   <tr>
     <td align="center" valign="top"><a href="#core-programming-languages"><img src="./assets/powershell-core-badge.svg" alt="PowerShell badge with official PowerShell logo" width="197" /></a></td>
-    <td></td>
+    <td align="center" valign="top"><a href="#core-programming-languages"><img src="./assets/css-core-badge.svg" alt="CSS badge with blue CSS3 shield logo" width="170" /></a></td>
     <td></td>
     <td></td>
   </tr>
