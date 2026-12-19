@@ -859,24 +859,120 @@
 ### 🛠️ APPLICATION ENGINEERING
 
 <p align="left">
-<a href="#application-engineering"><img src="https://img.shields.io/badge/.NET%20%2F%20Windows%20Forms%20(WinForms)-0369A1?style=for-the-badge" alt=".NET / Windows Forms (WinForms)" /></a>
-<a href="#application-engineering"><img src="https://img.shields.io/badge/Desktop%20Application%20Development-0369A1?style=for-the-badge" alt="Desktop Application Development" /></a>
-<a href="#application-engineering"><img src="https://img.shields.io/badge/Frontend%20UI%20%26%20Backend%20Application%20Logic-0369A1?style=for-the-badge" alt="Frontend UI &amp; Backend Application Logic" /></a>
-<a href="#application-engineering"><img src="https://img.shields.io/badge/UI%20%2F%20UX%20%2F%20User--Centered%20Design-0369A1?style=for-the-badge" alt="UI / UX / User-Centered Design" /></a>
-<a href="#application-engineering"><img src="https://img.shields.io/badge/Feature%20Implementation%20%26%20Architecture%20Basics-0369A1?style=for-the-badge" alt="Feature Implementation &amp; Architecture Basics" /></a>
-<a href="#application-engineering"><img src="https://img.shields.io/badge/Debugging%20%2F%20Bug%20Fixing%20%2F%20Functional%20Testing-0369A1?style=for-the-badge" alt="Debugging / Bug Fixing / Functional Testing" /></a>
-<a href="#application-engineering"><img src="https://img.shields.io/badge/MSIX%20Packaging%20%2F%20Microsoft%20Store%20Submission-0369A1?style=for-the-badge" alt="MSIX Packaging / Microsoft Store Submission" /></a>
+<picture><img src="./assets/app-tools/gold-e4b754c2f092.png" alt="Windows Desktop Development" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-a4f55b21bc74.png" alt=".NET" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-2513250bb8ec.png" alt="Windows Forms" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-fc91878d2a2c.png" alt="Application Architecture" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-8e0072dafb36.png" alt="Feature Implementation" height="28" /></picture>
+<br>
+<picture><img src="./assets/app-tools/gold-574b386c3a99.png" alt="User-Centered Design" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-bd3cc59c9de0.png" alt="UI Layout" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-441cf6a37059.png" alt="Interaction Design" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-84ef42a5a43a.png" alt="Keyboard Navigation" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-bfbabee35445.png" alt="Focus Management" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-196228cf909a.png" alt="Accessible Forms" height="28" /></picture>
+<br>
+<picture><img src="./assets/app-tools/gold-304c8cee61b6.png" alt="Frontend UI" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-ff49ca6634bf.png" alt="Backend Logic" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-d29d7b2b669e.png" alt="Event Handling" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-aaa21c239590.png" alt="Input Validation" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-4c7fdd36d136.png" alt="State Management" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-29a27c3588f3.png" alt="Undo / Redo" height="28" /></picture>
+<br>
+<picture><img src="./assets/app-tools/gold-578e3044d4b1.png" alt="Async Task Scheduling" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-ceaad805362e.png" alt="Cancellation Handling" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-c7814a486036.png" alt="Backpressure" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-b84a17711322.png" alt="Concurrency Limits" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-58cf3c783411.png" alt="Dependency Resolution" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-aa0abbcfa073.png" alt="Thread-Safe Caching" height="28" /></picture>
+<br>
+<picture><img src="./assets/app-tools/gold-1f4bf1a30a86.png" alt="Binary Frame Parsing" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-be1ebf77fb9c.png" alt="Streaming CSV Import" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-2802a867f982.png" alt="JSON Import / Export" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-a49c1feeb0a5.png" alt="Schema Validation" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-ee8f6a13d290.png" alt="Unicode Handling" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-5b4a44141637.png" alt="Archive Validation" height="28" /></picture>
+<br>
+<picture><img src="./assets/app-tools/gold-419eda22097f.png" alt="SQLite Transactions" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-157ba01fc274.png" alt="WAL Mode" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-ffcbaac592af.png" alt="Idempotent Writes" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-2594650093fe.png" alt="Snapshot Persistence" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-0678e3273648.png" alt="Atomic File Replacement" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-3801b910617f.png" alt="Crash Recovery" height="28" /></picture>
+<br>
+<picture><img src="./assets/app-tools/gold-522fe1f74ab2.png" alt="Resource Disposal" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-17c387fa5e86.png" alt="Memory Pooling" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-355cd3a94777.png" alt="Exception Safety" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-e657a7789b71.png" alt="Conflict Detection" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-6bf58865c0dd.png" alt="Stale Response Handling" height="28" /></picture>
+<br>
+<picture><img src="./assets/app-tools/gold-57041c1da606.png" alt="Debugging" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-36748932765d.png" alt="Defect Resolution" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-cd522f176117.png" alt="Functional Testing" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-1d585b584222.png" alt="MSIX Packaging" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-f629f1dae3ac.png" alt="Microsoft Store Submission" height="28" /></picture>
 </p>
 
 ### ⚙️ TOOLING & AUTOMATION
 
 <p align="left">
-<a href="#tooling--automation"><img src="https://img.shields.io/badge/Visual%20Studio%20%2F%20Visual%20Studio%20Code-475569?style=for-the-badge" alt="Visual Studio / Visual Studio Code" /></a>
-<a href="#tooling--automation"><img src="https://img.shields.io/badge/Claude%20Code%20%2F%20VS%20Code%20Integration-475569?style=for-the-badge" alt="Claude Code / VS Code Integration" /></a>
-<a href="#tooling--automation"><img src="https://img.shields.io/badge/AI--Assisted%20C%23%2F.NET%20%26%20LLM--Assisted%20Development-475569?style=for-the-badge" alt="AI-Assisted C#/.NET &amp; LLM-Assisted Development" /></a>
-<a href="#tooling--automation"><img src="https://img.shields.io/badge/AI%20Tools%3A%20Research%20%2F%20Code%20Analysis%20%2F%20Debugging%20%2F%20Review-475569?style=for-the-badge" alt="AI Tools: Research / Code Analysis / Debugging / Review" /></a>
-<a href="#tooling--automation"><img src="https://img.shields.io/badge/Automated%20File%20Editing%20%2F%20Build%20%2F%20Execution-475569?style=for-the-badge" alt="Automated File Editing / Build / Execution" /></a>
-<a href="#tooling--automation"><img src="https://img.shields.io/badge/VSIX%20Packaging%20%2F%20VS%20%26%20VS%20Code%20Extension%20Development-475569?style=for-the-badge" alt="VSIX Packaging / VS &amp; VS Code Extension Development" /></a>
+<picture><img src="./assets/app-tools/gold-cf835112b9d2.png" alt="Visual Studio" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-c7a8fc62cea4.png" alt="Visual Studio Code" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-a7bf7cbe048b.png" alt="Claude Code Integration in VS Code" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-21e80d68fe08.png" alt="Visual Studio Extensions" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-34dbc701c8a3.png" alt="VS Code Extensions" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-b5b229bc2ddc.png" alt="VSIX Packaging" height="28" /></picture>
+<br>
+<picture><img src="./assets/app-tools/gold-ab80d42ddac2.png" alt="AI-Assisted C# / .NET" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-842936df47b2.png" alt="LLM-Assisted Research" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-df4b16d48e8e.png" alt="AI Code Analysis" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-f0da3a43bf3a.png" alt="AI Debugging" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-91b8e38c0b41.png" alt="AI Code Review" height="28" /></picture>
+<br>
+<picture><img src="./assets/app-tools/gold-1603c9ea4e39.png" alt="Automated File Editing" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-449d67631705.png" alt="Build Automation" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-b83278a1d51b.png" alt="Automated Execution" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-ac4ac9116737.png" alt="MSVC" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-852b694a07f6.png" alt="dotnet build" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-a7a903746315.png" alt="PowerShell Scripting" height="28" /></picture>
+<br>
+<picture><img src="./assets/app-tools/gold-9f0949dd5c16.png" alt="Pipeline Processing" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-d5c54ca60b9c.png" alt="Runspace Pools" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-2c77981786a4.png" alt="Parallel Job Limits" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-6835023f4088.png" alt="Ordered Result Collection" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-2f8256927d2f.png" alt="Error Stream Handling" height="28" /></picture>
+<br>
+<picture><img src="./assets/app-tools/gold-b9687cc99659.png" alt="ProcessStartInfo" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-86375d2bd781.png" alt="Argument Passing" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-b62eb3fe0455.png" alt="Async Output Capture" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-5b2ea6ec44ca.png" alt="Process Timeouts" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-d4eb689d0f14.png" alt="Process Tree Cleanup" height="28" /></picture>
+<br>
+<picture><img src="./assets/app-tools/gold-b86f9fa6e0c5.png" alt="Python unittest" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-eb921618e622.png" alt="IsolatedAsyncioTestCase" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-e04fe04f4c98.png" alt="Randomized Testing" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-f970df11ed3c.png" alt="Fault Injection" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-f014f817a165.png" alt="Multiprocess Stress Testing" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-347d2fab1294.png" alt="tracemalloc" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-585fceb0f682.png" alt="Stopwatch Timing" height="28" /></picture>
+<br>
+<picture><img src="./assets/app-tools/gold-6458d30967f4.png" alt="Edge Automation" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-6f483ec2cb28.png" alt="DevTools Protocol" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-9732c14a177b.png" alt="WebSocket Messaging" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-0dd79362c2e2.png" alt="DOM Inspection" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-a18075fcf460.png" alt="Screenshot Capture" height="28" /></picture>
+<br>
+<picture><img src="./assets/app-tools/gold-365605cb0d9b.png" alt="Computed Style Checks" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-0d7c1e76f048.png" alt="Layout Measurement" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-7ed24cbb3442.png" alt="Overflow Detection" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-729f4bb62872.png" alt="Animation Timing Checks" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-cde150e7c059.png" alt="Accessibility Tree Inspection" height="28" /></picture>
+<br>
+<picture><img src="./assets/app-tools/gold-4098e529f09b.png" alt="Keyboard Input Simulation" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-be3eef8a56b7.png" alt="Form Validation Tests" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-1699414d2ba2.png" alt="Event Order Verification" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-d9a1b944556e.png" alt="Async Cancellation Tests" height="28" /></picture>
+<picture><img src="./assets/app-tools/gold-40729cef7403.png" alt="File Integrity Checks" height="28" /></picture>
 </p>
 
 ## ⚙️ DEVELOPMENT WORKFLOW
