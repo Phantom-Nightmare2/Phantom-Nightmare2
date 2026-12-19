@@ -986,6 +986,11 @@
 
 The custom programming language badges on this profile are original designs by **Phantom-Nightmare2**. These designs are protected by copyright. Copying or distributing them requires prior permission from Phantom-Nightmare2 or a license that allows it.
 
+## ❄️ ABOUT THIS SKILL TREE
+
+This skill tree brings together my own software development skills and the capabilities of the AI agents I designed and built. It also covers how I define each agent’s role, develop its skills, and coordinate multiple agents in a shared workflow.
+
+I personally ran the tests and reviewed the resulting code and behavior against each task’s requirements. Each badge represents a specific technique I verified through that process. I include only what I could confirm from the results.
 
 ---
 
