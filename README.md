@@ -684,21 +684,53 @@
 ### 🧠 AI AGENT ENGINEERING
 
 <p align="left">
-<a href="#ai-agent-engineering"><img src="https://img.shields.io/badge/AI%20Development%20%2F%20LLM%20Architecture%20%26%20Utilization-7C3AED?style=for-the-badge" alt="AI Development / LLM Architecture &amp; Utilization" /></a>
-<a href="#ai-agent-engineering"><img src="https://img.shields.io/badge/LLM%20AI%20Agent%20Development-7C3AED?style=for-the-badge" alt="LLM AI Agent Development" /></a>
-<a href="#ai-agent-engineering"><img src="https://img.shields.io/badge/Claude%20Code%20Custom%20Subagents-7C3AED?style=for-the-badge" alt="Claude Code Custom Subagents" /></a>
-<a href="#ai-agent-engineering"><img src="https://img.shields.io/badge/Role--Based%20Agent%20Prompts%20%26%20Rules-7C3AED?style=for-the-badge" alt="Role-Based Agent Prompts &amp; Rules" /></a>
-<a href="#ai-agent-engineering"><img src="https://img.shields.io/badge/Shared%20Agent%20Environments%20Across%20Projects-7C3AED?style=for-the-badge" alt="Shared Agent Environments Across Projects" /></a>
+<picture><img src="./assets/ai/gold-e6499cb1b1f9.png" alt="Custom AI Workflow Development" height="28" /></picture>
+<picture><img src="./assets/ai/gold-0349c49fed77.png" alt="LLM Agent Architecture" height="28" /></picture>
+<picture><img src="./assets/ai/gold-cf0dc2465580.png" alt="AI Agent Development" height="28" /></picture>
+<picture><img src="./assets/ai/gold-ea569204bfd4.png" alt="LLM Integration" height="28" /></picture>
+<picture><img src="./assets/ai/gold-e199ffea4e85.png" alt="Claude Code Subagents" height="28" /></picture>
+<picture><img src="./assets/ai/gold-bdb763c324be.png" alt="Agent Skill Design" height="28" /></picture>
+<picture><img src="./assets/ai/gold-6fc52883540d.png" alt="Skill Expansion" height="28" /></picture>
+<picture><img src="./assets/ai/gold-87b422bffec3.png" alt="Role-Based Prompting" height="28" /></picture>
+<picture><img src="./assets/ai/gold-7580e87b2d80.png" alt="Agent Behavior Rules" height="28" /></picture>
+<picture><img src="./assets/ai/gold-f366410f447f.png" alt="Task Scope Controls" height="28" /></picture>
+<picture><img src="./assets/ai/gold-8710c12b9254.png" alt="Cross-Project Agent Environments" height="28" /></picture>
+<picture><img src="./assets/ai/gold-57323799df1e.png" alt="Tool Integration" height="28" /></picture>
+<picture><img src="./assets/ai/gold-9ef8afb80fe6.png" alt="Autonomous Implementation" height="28" /></picture>
+<picture><img src="./assets/ai/gold-af30e2fd29b2.png" alt="Agent Debugging" height="28" /></picture>
+<picture><img src="./assets/ai/gold-aafe3c3c6290.png" alt="Agent Capability Evaluation" height="28" /></picture>
+<picture><img src="./assets/ai/gold-63164f89a276.png" alt="8-Language Code Evaluation" height="28" /></picture>
+<picture><img src="./assets/ai/gold-aa544f5a5bf1.png" alt="80 Programming Challenges" height="28" /></picture>
+<picture><img src="./assets/ai/gold-b619285569bf.png" alt="Boundary Testing" height="28" /></picture>
+<picture><img src="./assets/ai/gold-41a7131dbe45.png" alt="Failure Recovery Testing" height="28" /></picture>
+<picture><img src="./assets/ai/gold-6ffd996c6c8d.png" alt="Regression Testing" height="28" /></picture>
+<picture><img src="./assets/ai/gold-cc4c20eb74b7.png" alt="GUI Automation Testing" height="28" /></picture>
+<picture><img src="./assets/ai/gold-3357908afe38.png" alt="Test Evidence Review" height="28" /></picture>
 </p>
 
 ### 🔷 MULTI-AGENT ORCHESTRATION
 
 <p align="left">
-<a href="#multi-agent-orchestration"><img src="https://img.shields.io/badge/AI%20%2F%20LLM%20Orchestration-4338CA?style=for-the-badge" alt="AI / LLM Orchestration" /></a>
-<a href="#multi-agent-orchestration"><img src="https://img.shields.io/badge/Cross--Orchestration%20%26%20Hierarchical%20Multi--Agent%20Systems-4338CA?style=for-the-badge" alt="Cross-Orchestration &amp; Hierarchical Multi-Agent Systems" /></a>
-<a href="#multi-agent-orchestration"><img src="https://img.shields.io/badge/Implementation%20%2F%20Review%20Role%20Separation-4338CA?style=for-the-badge" alt="Implementation / Review Role Separation" /></a>
-<a href="#multi-agent-orchestration"><img src="https://img.shields.io/badge/Implementation%20%E2%86%92%20Review%20%E2%86%92%20Revision-4338CA?style=for-the-badge" alt="Implementation → Review → Revision" /></a>
-<a href="#multi-agent-orchestration"><img src="https://img.shields.io/badge/Human--in--the--Loop%20Development%20Management-4338CA?style=for-the-badge" alt="Human-in-the-Loop Development Management" /></a>
+<picture><img src="./assets/ai/gold-6c61f62ee49e.png" alt="13-Agent Orchestration" height="28" /></picture>
+<picture><img src="./assets/ai/gold-4c0bdcfbc7f9.png" alt="HECATE · System Oversight" height="28" /></picture>
+<picture><img src="./assets/ai/gold-5832dc99b782.png" alt="Two Division Commanders" height="28" /></picture>
+<picture><img src="./assets/ai/gold-45d106730661.png" alt="10 Specialist Agents" height="28" /></picture>
+<picture><img src="./assets/ai/gold-3ca15846ab0a.png" alt="Hierarchical Agent Architecture" height="28" /></picture>
+<picture><img src="./assets/ai/gold-e55b567be457.png" alt="AI / LLM Orchestration" height="28" /></picture>
+<picture><img src="./assets/ai/gold-e4145dc69d1b.png" alt="Cross-Division Coordination" height="28" /></picture>
+<picture><img src="./assets/ai/gold-e20d90156d8f.png" alt="Software Engineering Team" height="28" /></picture>
+<picture><img src="./assets/ai/gold-7d7f7b4dd6b4.png" alt="AI Engineering Team" height="28" /></picture>
+<picture><img src="./assets/ai/gold-f2037ffbbd51.png" alt="Task Decomposition" height="28" /></picture>
+<picture><img src="./assets/ai/gold-17f0b38c63bf.png" alt="Skill-Based Task Assignment" height="28" /></picture>
+<picture><img src="./assets/ai/gold-0ba88e926943.png" alt="Agent Delegation" height="28" /></picture>
+<picture><img src="./assets/ai/gold-66e84a09a62d.png" alt="Implementation &amp; Review Separation" height="28" /></picture>
+<picture><img src="./assets/ai/gold-48d5e7d98d47.png" alt="Review &amp; Revision Cycles" height="28" /></picture>
+<picture><img src="./assets/ai/gold-ca2d91e66571.png" alt="Integration Testing" height="28" /></picture>
+<picture><img src="./assets/ai/gold-5f83186ca507.png" alt="Quality Control" height="28" /></picture>
+<picture><img src="./assets/ai/gold-061699e64de5.png" alt="Escalation to HECATE" height="28" /></picture>
+<picture><img src="./assets/ai/gold-c777d6c7bd75.png" alt="Human-in-the-Loop Control" height="28" /></picture>
+<picture><img src="./assets/ai/gold-af5776acbb16.png" alt="Workflow Progress Tracking" height="28" /></picture>
+<picture><img src="./assets/ai/gold-89b2274def67.png" alt="Token Usage Tracking" height="28" /></picture>
 </p>
 
 ### 🛠️ APPLICATION ENGINEERING
