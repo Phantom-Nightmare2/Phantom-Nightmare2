@@ -37,7 +37,7 @@
 
 <div align="center">
 
-# <img src="./assets/achievements-sapphire-crown.png?v=2e559887" width="44" height="44" align="absmiddle" alt="" />実績
+# <img src="./assets/achievements-crown-raised.png" width="36" height="44" align="absmiddle" alt="" />&nbsp;実績
 
 <sub>Microsoft Storeで公開したアプリ</sub>
 
