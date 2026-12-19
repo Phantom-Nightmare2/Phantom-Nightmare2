@@ -14,7 +14,7 @@
   <tr>
     <td align="center" valign="middle"><a href="#core-programming-languages"><img src="./assets/c-sapphire-nameplate.png?v=bd5156ab" alt="C language sapphire diamond badge" width="197" /></a></td>
     <td align="center" valign="middle"><a href="#core-programming-languages"><img src="./assets/csharp-sapphire-nameplate.png?v=b4a72c4e" alt="C#" width="197" /></a></td>
-    <td align="center" valign="top"><a href="#core-programming-languages"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++ badge with C++ logo" width="185" /></a></td>
+    <td align="center" valign="middle"><a href="#core-programming-languages"><img src="./assets/cpp-sapphire-nameplate.png?v=86094fcf" alt="C++" width="197" /></a></td>
     <td align="center" valign="top"><a href="#core-programming-languages"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python badge with Python logo" width="245" /></a></td>
   </tr>
   <tr>
