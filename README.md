@@ -97,6 +97,7 @@
 <a href="#programming--data"><img src="https://img.shields.io/badge/JSON-0E7490?style=for-the-badge" alt="JSON" /></a>
 <a href="#programming--data"><img src="https://img.shields.io/badge/XML-0E7490?style=for-the-badge" alt="XML" /></a>
 <a href="#programming--data"><img src="https://img.shields.io/badge/SQL%20(Basic)-0E7490?style=for-the-badge" alt="SQL (Basic)" /></a>
+<a href="#programming--data"><img src="./assets/programming-sqlite.svg" alt="SQLite" height="28" /></a>
 </p>
 
 ### 💎 C LANGUAGE DEVELOPMENT

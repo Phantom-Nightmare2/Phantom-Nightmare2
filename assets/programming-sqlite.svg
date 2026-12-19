@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="79" height="28" viewBox="0 0 158 56" role="img" aria-label="SQLite">
+<defs>
+<linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff7bd"/><stop offset=".1" stop-color="#99500e"/><stop offset=".23" stop-color="#ffe9a1"/><stop offset=".55" stop-color="#f5c353"/><stop offset=".85" stop-color="#d99529"/><stop offset="1" stop-color="#fff2a2"/></linearGradient>
+<linearGradient id="blue" x2=".3" y2="1"><stop stop-color="#1971e9"/><stop offset=".5" stop-color="#042792"/><stop offset="1" stop-color="#020e46"/></linearGradient>
+<path id="gem" d="M0 -4 4 0 0 4 -4 0Z" fill="url(#blue)" stroke="#fff4bd"/>
+</defs>
+<rect x="1" y="1" width="156" height="54" fill="url(#gold)" stroke="#b47921" stroke-width="2"/>
+<rect x="4" y="5" width="150" height="46" fill="none" stroke="#fff2d2" stroke-width="3"/>
+<rect x="6" y="8" width="146" height="40" fill="none" stroke="#905416"/>
+<circle cx="29" cy="28" r="24" fill="url(#gold)" stroke="#905416"/>
+<circle cx="29" cy="28" r="20" fill="url(#blue)" stroke="#fff4c5" stroke-width="2"/>
+<g fill="url(#gold)" stroke="#603701"><path d="M17 19v18a12 5 0 0 0 24 0V19Z"/><ellipse cx="29" cy="19" rx="12" ry="5"/><path d="M17 25a12 5 0 0 0 24 0M17 31a12 5 0 0 0 24 0" fill="none" stroke-width="2"/></g>
+<g xmlns:xlink="http://www.w3.org/1999/xlink"><use xlink:href="#gem" x="6" y="6"/><use xlink:href="#gem" x="6" y="50"/><use xlink:href="#gem" x="152" y="6"/><use xlink:href="#gem" x="152" y="50"/><use xlink:href="#gem" x="100" y="5"/><use xlink:href="#gem" x="100" y="51"/></g>
+<text x="101" y="37" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-weight="bold" font-size="28" textLength="89" lengthAdjust="spacingAndGlyphs" fill="url(#blue)">SQLite</text>
+</svg>
