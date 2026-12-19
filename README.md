@@ -706,6 +706,69 @@
 <picture><img src="./assets/ai/gold-6ffd996c6c8d.png" alt="Regression Testing" height="28" /></picture>
 <picture><img src="./assets/ai/gold-cc4c20eb74b7.png" alt="GUI Automation Testing" height="28" /></picture>
 <picture><img src="./assets/ai/gold-3357908afe38.png" alt="Test Evidence Review" height="28" /></picture>
+<br>
+<picture><img src="./assets/ai/gold-585a4c39446c.png" alt="Emperor Skill Set Design" height="28" /></picture>
+<picture><img src="./assets/ai/gold-a1bdb062695d.png" alt="Autonomous System Architecture" height="28" /></picture>
+<picture><img src="./assets/ai/gold-50c91b4a942b.png" alt="Technical Investigation" height="28" /></picture>
+<picture><img src="./assets/ai/gold-dcaa3ed5e1b4.png" alt="Agent Skill Integration" height="28" /></picture>
+<picture><img src="./assets/ai/gold-2b9875ee7349.png" alt="Permission Boundaries" height="28" /></picture>
+<br>
+<picture><img src="./assets/ai/gold-844770c9bdcb.png" alt="MIRELUNA · Training Data" height="28" /></picture>
+<picture><img src="./assets/ai/gold-d38d635395a8.png" alt="Data Provenance" height="28" /></picture>
+<picture><img src="./assets/ai/gold-767e47a210f2.png" alt="Normalization" height="28" /></picture>
+<picture><img src="./assets/ai/gold-7be265dfb36c.png" alt="Deduplication" height="28" /></picture>
+<picture><img src="./assets/ai/gold-e8f80f3a35fc.png" alt="Label Quality Checks" height="28" /></picture>
+<picture><img src="./assets/ai/gold-19731b573b68.png" alt="Dataset Splitting" height="28" /></picture>
+<picture><img src="./assets/ai/gold-fcdb5715eb3c.png" alt="Leakage Prevention" height="28" /></picture>
+<picture><img src="./assets/ai/gold-b8a9517d39be.png" alt="Class Distribution Analysis" height="28" /></picture>
+<picture><img src="./assets/ai/gold-3d705e437d36.png" alt="Dataset Versioning" height="28" /></picture>
+<br>
+<picture><img src="./assets/ai/gold-11ba25447190.png" alt="THALENIA · Model Training" height="28" /></picture>
+<picture><img src="./assets/ai/gold-3d5fa1064768.png" alt="Model Architecture Selection" height="28" /></picture>
+<picture><img src="./assets/ai/gold-a57e9907b9fb.png" alt="Training Pipelines" height="28" /></picture>
+<picture><img src="./assets/ai/gold-54c127175c87.png" alt="Loss Functions" height="28" /></picture>
+<picture><img src="./assets/ai/gold-1885b0c9d48e.png" alt="Optimizer Selection" height="28" /></picture>
+<picture><img src="./assets/ai/gold-7e4197d8c442.png" alt="Hyperparameter Tuning" height="28" /></picture>
+<picture><img src="./assets/ai/gold-7c5a24023aeb.png" alt="Fine-Tuning" height="28" /></picture>
+<picture><img src="./assets/ai/gold-1d192ebf3b1b.png" alt="Learning Curve Analysis" height="28" /></picture>
+<picture><img src="./assets/ai/gold-e52073830829.png" alt="Overfitting Detection" height="28" /></picture>
+<picture><img src="./assets/ai/gold-0fb14aa2a5dd.png" alt="Checkpoint Management" height="28" /></picture>
+<picture><img src="./assets/ai/gold-c1ff1fa42477.png" alt="Training Cost Comparison" height="28" /></picture>
+<br>
+<picture><img src="./assets/ai/gold-97eeb3d119f3.png" alt="AQUERIS · LLM &amp; RAG" height="28" /></picture>
+<picture><img src="./assets/ai/gold-5eff4d373c73.png" alt="Document Ingestion" height="28" /></picture>
+<picture><img src="./assets/ai/gold-d33a23561670.png" alt="Document Chunking" height="28" /></picture>
+<picture><img src="./assets/ai/gold-02e2de0bd764.png" alt="Embedding Search" height="28" /></picture>
+<picture><img src="./assets/ai/gold-39a85df6ef22.png" alt="Source Grounding" height="28" /></picture>
+<picture><img src="./assets/ai/gold-872011c00aed.png" alt="Context Design" height="28" /></picture>
+<picture><img src="./assets/ai/gold-154f5142bc67.png" alt="Structured Outputs" height="28" /></picture>
+<picture><img src="./assets/ai/gold-4824f8e1309e.png" alt="Tool Calling" height="28" /></picture>
+<picture><img src="./assets/ai/gold-7b7d54d8bb24.png" alt="Tool Schema Validation" height="28" /></picture>
+<picture><img src="./assets/ai/gold-c2a0d07f6fbd.png" alt="Retrieval Evaluation" height="28" /></picture>
+<picture><img src="./assets/ai/gold-33d51899c7b5.png" alt="Tool Failure Diagnosis" height="28" /></picture>
+<br>
+<picture><img src="./assets/ai/gold-b11e29a9c6e8.png" alt="NERYSOLA · Multimodal AI" height="28" /></picture>
+<picture><img src="./assets/ai/gold-a448c201a588.png" alt="Image Classification" height="28" /></picture>
+<picture><img src="./assets/ai/gold-ab829a87a41f.png" alt="Object Detection" height="28" /></picture>
+<picture><img src="./assets/ai/gold-f03c931b4551.png" alt="Image Segmentation" height="28" /></picture>
+<picture><img src="./assets/ai/gold-f2ea9fecf4ee.png" alt="Alpha Channel Checks" height="28" /></picture>
+<picture><img src="./assets/ai/gold-676c1e6e58af.png" alt="Frame Timing" height="28" /></picture>
+<picture><img src="./assets/ai/gold-fd74069eabe3.png" alt="Temporal Consistency" height="28" /></picture>
+<picture><img src="./assets/ai/gold-469afe76ce48.png" alt="Audio-Video Synchronization" height="28" /></picture>
+<picture><img src="./assets/ai/gold-3931e4cf97fa.png" alt="Audio Quality Analysis" height="28" /></picture>
+<picture><img src="./assets/ai/gold-be7c8c587d38.png" alt="Artifact Diagnosis" height="28" /></picture>
+<br>
+<picture><img src="./assets/ai/gold-a9da07f2fcb5.png" alt="VELMARIA · MLOps" height="28" /></picture>
+<picture><img src="./assets/ai/gold-da3664a326a5.png" alt="Model Acceptance Criteria" height="28" /></picture>
+<picture><img src="./assets/ai/gold-a539191c1fee.png" alt="Quantization" height="28" /></picture>
+<picture><img src="./assets/ai/gold-cd3ea8b19f12.png" alt="Model Compression" height="28" /></picture>
+<picture><img src="./assets/ai/gold-c5389c8e36ea.png" alt="Runtime Compatibility" height="28" /></picture>
+<picture><img src="./assets/ai/gold-f892b9f6dae5.png" alt="Inference Latency" height="28" /></picture>
+<picture><img src="./assets/ai/gold-5333d3a95a8d.png" alt="Throughput Benchmarking" height="28" /></picture>
+<picture><img src="./assets/ai/gold-497efbb88888.png" alt="Model Versioning" height="28" /></picture>
+<picture><img src="./assets/ai/gold-1df3e7872b0c.png" alt="Deployment Monitoring" height="28" /></picture>
+<picture><img src="./assets/ai/gold-3c607528895b.png" alt="Model Rollback" height="28" /></picture>
+<picture><img src="./assets/ai/gold-cc16fb3d6210.png" alt="Output Parity Checks" height="28" /></picture>
 </p>
 
 ### 🔷 MULTI-AGENT ORCHESTRATION
@@ -731,6 +794,66 @@
 <picture><img src="./assets/ai/gold-c777d6c7bd75.png" alt="Human-in-the-Loop Control" height="28" /></picture>
 <picture><img src="./assets/ai/gold-af5776acbb16.png" alt="Workflow Progress Tracking" height="28" /></picture>
 <picture><img src="./assets/ai/gold-89b2274def67.png" alt="Token Usage Tracking" height="28" /></picture>
+<br>
+<picture><img src="./assets/ai/gold-bfc934afd20e.png" alt="17-Agent Roster" height="28" /></picture>
+<picture><img src="./assets/ai/gold-2f2964bc5299.png" alt="HECATE · Emperor-Class Agent" height="28" /></picture>
+<picture><img src="./assets/ai/gold-c2463fa44bef.png" alt="Owner Approval" height="28" /></picture>
+<picture><img src="./assets/ai/gold-a8de6aa9bd0f.png" alt="Scope Enforcement" height="28" /></picture>
+<picture><img src="./assets/ai/gold-42d6446a2018.png" alt="Change Conflict Prevention" height="28" /></picture>
+<picture><img src="./assets/ai/gold-55b335a39d18.png" alt="Final Technical Integration" height="28" /></picture>
+<picture><img src="./assets/ai/gold-42b561b6db61.png" alt="Evidence-Based QA" height="28" /></picture>
+<picture><img src="./assets/ai/gold-851839578505.png" alt="License Compliance" height="28" /></picture>
+<br>
+<picture><img src="./assets/ai/gold-6732213e322e.png" alt="FREYJA · Ice Witch Division" height="28" /></picture>
+<picture><img src="./assets/ai/gold-0c9f5733bb79.png" alt="Cross-Platform Coordination" height="28" /></picture>
+<picture><img src="./assets/ai/gold-24162ed87939.png" alt="Windows &amp; Web Integration" height="28" /></picture>
+<picture><img src="./assets/ai/gold-fad144853063.png" alt="Android &amp; iOS Coordination" height="28" /></picture>
+<br>
+<picture><img src="./assets/ai/gold-e12a194e3224.png" alt="KRYVELIA · Native &amp; GPU Computing" height="28" /></picture>
+<picture><img src="./assets/ai/gold-7a8e46e0a84c.png" alt="Shader Integration" height="28" /></picture>
+<picture><img src="./assets/ai/gold-80e3b7de4e7e.png" alt="Thread Synchronization" height="28" /></picture>
+<picture><img src="./assets/ai/gold-3c26d7e90f5c.png" alt="CPU &amp; GPU Profiling" height="28" /></picture>
+<picture><img src="./assets/ai/gold-e9d53caecd3a.png" alt="Before-and-After Benchmarks" height="28" /></picture>
+<br>
+<picture><img src="./assets/ai/gold-87f31ab3237f.png" alt="NIVELORA · UI/UX Engineering" height="28" /></picture>
+<picture><img src="./assets/ai/gold-b8739179c4ed.png" alt="Reference Image Analysis" height="28" /></picture>
+<picture><img src="./assets/ai/gold-d1b639ad3758.png" alt="DPI Scaling" height="28" /></picture>
+<picture><img src="./assets/ai/gold-0befd8da5713.png" alt="Interaction Feedback" height="28" /></picture>
+<picture><img src="./assets/ai/gold-83c8b51c3a13.png" alt="Visual Comparison" height="28" /></picture>
+<br>
+<picture><img src="./assets/ai/gold-7302a9c729a9.png" alt="SERYNIX · Web &amp; Mobile" height="28" /></picture>
+<picture><img src="./assets/ai/gold-56c5c184eebd.png" alt="PWA Integration" height="28" /></picture>
+<picture><img src="./assets/ai/gold-d54f0ba3ff92.png" alt="REST APIs" height="28" /></picture>
+<picture><img src="./assets/ai/gold-c1ed997a9332.png" alt="Session Management" height="28" /></picture>
+<picture><img src="./assets/ai/gold-89fd22f5f602.png" alt="Offline Synchronization" height="28" /></picture>
+<picture><img src="./assets/ai/gold-eed10aa299fb.png" alt="Retry &amp; Reconnection" height="28" /></picture>
+<picture><img src="./assets/ai/gold-004a1aaab0cd.png" alt="Duplicate Request Prevention" height="28" /></picture>
+<br>
+<picture><img src="./assets/ai/gold-022a2ca92750.png" alt="GLACERIA · Backend Systems" height="28" /></picture>
+<picture><img src="./assets/ai/gold-3c1a126a2219.png" alt="SQL Query Optimization" height="28" /></picture>
+<picture><img src="./assets/ai/gold-6c693a29249d.png" alt="Transaction Integrity" height="28" /></picture>
+<picture><img src="./assets/ai/gold-668113a39eeb.png" alt="Batch Processing" height="28" /></picture>
+<picture><img src="./assets/ai/gold-e715ff29a2a8.png" alt="Request Tracing" height="28" /></picture>
+<picture><img src="./assets/ai/gold-cc49c746c23b.png" alt="Root Cause Analysis" height="28" /></picture>
+<br>
+<picture><img src="./assets/ai/gold-d37e7a75c6c4.png" alt="RIMESTRA · Review &amp; QA" height="28" /></picture>
+<picture><img src="./assets/ai/gold-b810789f9516.png" alt="Requirements Review" height="28" /></picture>
+<picture><img src="./assets/ai/gold-ee00f974d7d3.png" alt="Defect Reproduction" height="28" /></picture>
+<picture><img src="./assets/ai/gold-476c9aa887dc.png" alt="GUI State Verification" height="28" /></picture>
+<picture><img src="./assets/ai/gold-bc068929ea6c.png" alt="Targeted Retesting" height="28" /></picture>
+<picture><img src="./assets/ai/gold-e5c10675f471.png" alt="Unverified Item Reporting" height="28" /></picture>
+<br>
+<picture><img src="./assets/ai/gold-1e11d3068afd.png" alt="NEMESIS · Water Witch Division" height="28" /></picture>
+<picture><img src="./assets/ai/gold-2d4d7477b026.png" alt="AI Skill Coordination" height="28" /></picture>
+<picture><img src="./assets/ai/gold-b39ef99398cf.png" alt="Data-to-Deployment Planning" height="28" /></picture>
+<picture><img src="./assets/ai/gold-3a5fbb1536a3.png" alt="Training &amp; Inference Role Separation" height="28" /></picture>
+<picture><img src="./assets/ai/gold-933ea2728621.png" alt="AI Application Integration" height="28" /></picture>
+<br>
+<picture><img src="./assets/ai/gold-079dd6fafe2d.png" alt="Four Support Agents" height="28" /></picture>
+<picture><img src="./assets/ai/gold-f516f480d897.png" alt="HERCULES · Technical Analysis" height="28" /></picture>
+<picture><img src="./assets/ai/gold-57d50b0f2ee3.png" alt="ACHILLES · Full-Stack Web" height="28" /></picture>
+<picture><img src="./assets/ai/gold-5f659a062e39.png" alt="VELKRIS · Implementation" height="28" /></picture>
+<picture><img src="./assets/ai/gold-d8e0b4032244.png" alt="NEXVARD · Research &amp; Code Review" height="28" /></picture>
 </p>
 
 ### 🛠️ APPLICATION ENGINEERING
