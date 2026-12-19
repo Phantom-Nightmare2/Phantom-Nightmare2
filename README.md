@@ -94,6 +94,9 @@
 <a href="#programming--data"><img src="./assets/programming-css.webp" alt="CSS" height="28" /></a>
 <a href="#programming--data"><img src="./assets/programming-html.webp" alt="HTML" height="28" /></a>
 <a href="#programming--data"><img src="./assets/programming-javascript.webp" alt="JavaScript" height="28" /></a>
+<a href="#programming--data"><img src="https://img.shields.io/badge/JSON-0E7490?style=for-the-badge" alt="JSON" /></a>
+<a href="#programming--data"><img src="https://img.shields.io/badge/XML-0E7490?style=for-the-badge" alt="XML" /></a>
+<a href="#programming--data"><img src="https://img.shields.io/badge/SQL%20(Basic)-0E7490?style=for-the-badge" alt="SQL (Basic)" /></a>
 </p>
 
 ### 💎 C LANGUAGE DEVELOPMENT
