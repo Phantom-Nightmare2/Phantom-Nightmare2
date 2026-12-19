@@ -493,6 +493,98 @@
 <picture><img src="./assets/css/gold-386bdde33cfe.png" alt="Animation Timing Checks" height="28" /></picture>
 </p>
 
+### ❄️ HTML言語
+
+<p align="left">
+<picture><img src="./assets/html/gold-96f774d2dce5.png" alt="HTML Tokenization" height="28" /></picture>
+<picture><img src="./assets/html/gold-a24422727f7b.png" alt="Tree Construction" height="28" /></picture>
+<picture><img src="./assets/html/gold-8577ccc8d758.png" alt="Parser Insertion Modes" height="28" /></picture>
+<picture><img src="./assets/html/gold-b222d27f602d.png" alt="Foster Parenting" height="28" /></picture>
+<picture><img src="./assets/html/gold-0ede7b03fb8c.png" alt="Adoption Agency Algorithm" height="28" /></picture>
+<picture><img src="./assets/html/gold-59eab2744545.png" alt="Implied End Tags" height="28" /></picture>
+<picture><img src="./assets/html/gold-312dfbfbbd6a.png" alt="DOMParser" height="28" /></picture>
+<picture><img src="./assets/html/gold-064751ad9c10.png" alt="DOM Tree Inspection" height="28" /></picture>
+<picture><img src="./assets/html/gold-eac9b915f2dc.png" alt="RCDATA" height="28" /></picture>
+<picture><img src="./assets/html/gold-f9a3a812d2b9.png" alt="RAWTEXT" height="28" /></picture>
+<picture><img src="./assets/html/gold-c0520b6e1302.png" alt="Script Data" height="28" /></picture>
+<picture><img src="./assets/html/gold-0a8ecd3bbe3f.png" alt="Character References" height="28" /></picture>
+<picture><img src="./assets/html/gold-0fe000263dbd.png" alt="Attribute Escaping" height="28" /></picture>
+<picture><img src="./assets/html/gold-1b031dc1e1e9.png" alt="HTML Namespaces" height="28" /></picture>
+<picture><img src="./assets/html/gold-6f881483cdf5.png" alt="Inline SVG" height="28" /></picture>
+<picture><img src="./assets/html/gold-2e8d6005762d.png" alt="SVG foreignObject" height="28" /></picture>
+<picture><img src="./assets/html/gold-c0fffa67db9b.png" alt="namespaceURI" height="28" /></picture>
+<picture><img src="./assets/html/gold-a9daa8bdaa81.png" alt="Form Ownership" height="28" /></picture>
+<picture><img src="./assets/html/gold-946946e26c08.png" alt="External Form Controls" height="28" /></picture>
+<picture><img src="./assets/html/gold-1dbf8cbbeffe.png" alt="Fieldset Grouping" height="28" /></picture>
+<picture><img src="./assets/html/gold-3007fe80a4b8.png" alt="Legend Exceptions" height="28" /></picture>
+<picture><img src="./assets/html/gold-60d3ab843e37.png" alt="Disabled State Propagation" height="28" /></picture>
+<picture><img src="./assets/html/gold-951aaef3bc65.png" alt="Option Groups" height="28" /></picture>
+<picture><img src="./assets/html/gold-0450b79f6a29.png" alt="FormData" height="28" /></picture>
+<picture><img src="./assets/html/gold-30f3c112cdf6.png" alt="Entry Ordering" height="28" /></picture>
+<picture><img src="./assets/html/gold-0d79f5ab7822.png" alt="Submitter Overrides" height="28" /></picture>
+<picture><img src="./assets/html/gold-64cac9a96d85.png" alt="Constraint Validation" height="28" /></picture>
+<picture><img src="./assets/html/gold-6773e51886d9.png" alt="Number Input Bounds" height="28" /></picture>
+<picture><img src="./assets/html/gold-83add1522d49.png" alt="Step Base Calculation" height="28" /></picture>
+<picture><img src="./assets/html/gold-df34e90864ce.png" alt="Radio Groups" height="28" /></picture>
+<picture><img src="./assets/html/gold-5e170c0a960a.png" alt="Pattern Matching" height="28" /></picture>
+<picture><img src="./assets/html/gold-324f5f1c704c.png" alt="ValidityState" height="28" /></picture>
+<picture><img src="./assets/html/gold-485108c234f6.png" alt="checkValidity()" height="28" /></picture>
+<picture><img src="./assets/html/gold-88732d4ab51c.png" alt="reportValidity()" height="28" /></picture>
+<picture><img src="./assets/html/gold-64b6cf8a2d4a.png" alt="requestSubmit()" height="28" /></picture>
+<picture><img src="./assets/html/gold-6bcc0aa02780.png" alt="formnovalidate" height="28" /></picture>
+<picture><img src="./assets/html/gold-2080a68e0dd1.png" alt="Table Slot Mapping" height="28" /></picture>
+<picture><img src="./assets/html/gold-7e6dcb2cbb0d.png" alt="Table Captions" height="28" /></picture>
+<picture><img src="./assets/html/gold-d5f9636b61ab.png" alt="Column Groups" height="28" /></picture>
+<picture><img src="./assets/html/gold-7090ccaf2c2f.png" alt="Row Groups" height="28" /></picture>
+<picture><img src="./assets/html/gold-8e19413b8161.png" alt="rowspan=0" height="28" /></picture>
+<picture><img src="./assets/html/gold-6095f9b3f527.png" alt="Column Spans" height="28" /></picture>
+<picture><img src="./assets/html/gold-3267af2a4543.png" alt="Header Scope" height="28" /></picture>
+<picture><img src="./assets/html/gold-5c80c68267ea.png" alt="Multi-Level Headers" height="28" /></picture>
+<picture><img src="./assets/html/gold-0236863b476a.png" alt="Responsive Images" height="28" /></picture>
+<picture><img src="./assets/html/gold-4539f35ee898.png" alt="Picture Source Selection" height="28" /></picture>
+<picture><img src="./assets/html/gold-f03b5d229124.png" alt="Art Direction" height="28" /></picture>
+<picture><img src="./assets/html/gold-ea84c27300a8.png" alt="Media Conditions" height="28" /></picture>
+<picture><img src="./assets/html/gold-21a845c24224.png" alt="srcset" height="28" /></picture>
+<picture><img src="./assets/html/gold-16dd6827cb5a.png" alt="sizes" height="28" /></picture>
+<picture><img src="./assets/html/gold-43b60e7dbc8f.png" alt="Density Normalization" height="28" /></picture>
+<picture><img src="./assets/html/gold-c6d90db3c4a0.png" alt="Device Pixel Ratio" height="28" /></picture>
+<picture><img src="./assets/html/gold-5179b1eafb73.png" alt="currentSrc" height="28" /></picture>
+<picture><img src="./assets/html/gold-b281e71a074f.png" alt="Image Alt Text" height="28" /></picture>
+<picture><img src="./assets/html/gold-8055b092d03c.png" alt="iframe Sandboxing" height="28" /></picture>
+<picture><img src="./assets/html/gold-35ae86b076c9.png" alt="srcdoc" height="28" /></picture>
+<picture><img src="./assets/html/gold-e9f8846c3678.png" alt="Origin Isolation" height="28" /></picture>
+<picture><img src="./assets/html/gold-17d6683e2036.png" alt="Script Permissions" height="28" /></picture>
+<picture><img src="./assets/html/gold-ea9063e9f05a.png" alt="Form Permissions" height="28" /></picture>
+<picture><img src="./assets/html/gold-fea4874c74fb.png" alt="Popup Restrictions" height="28" /></picture>
+<picture><img src="./assets/html/gold-9643a8fa1056.png" alt="Navigation Restrictions" height="28" /></picture>
+<picture><img src="./assets/html/gold-bf9749eae3d1.png" alt="Declarative Shadow DOM" height="28" /></picture>
+<picture><img src="./assets/html/gold-151c357b9c7c.png" alt="Shadow Roots" height="28" /></picture>
+<picture><img src="./assets/html/gold-85c0d6abacda.png" alt="Inert Templates" height="28" /></picture>
+<picture><img src="./assets/html/gold-06e425fa7009.png" alt="Template Content" height="28" /></picture>
+<picture><img src="./assets/html/gold-e0e89430961b.png" alt="Named Slots" height="28" /></picture>
+<picture><img src="./assets/html/gold-91ef0a116c41.png" alt="Default Slots" height="28" /></picture>
+<picture><img src="./assets/html/gold-1b7f80832a61.png" alt="Slot Fallbacks" height="28" /></picture>
+<picture><img src="./assets/html/gold-d64d52a2bcd3.png" alt="assignedNodes()" height="28" /></picture>
+<picture><img src="./assets/html/gold-7d507d024970.png" alt="Exclusive Details Groups" height="28" /></picture>
+<picture><img src="./assets/html/gold-c22f5fe8418d.png" alt="Summary Controls" height="28" /></picture>
+<picture><img src="./assets/html/gold-b49cbb976da5.png" alt="Popover API" height="28" /></picture>
+<picture><img src="./assets/html/gold-45c98577151d.png" alt="Popover Targets" height="28" /></picture>
+<picture><img src="./assets/html/gold-ae2043904459.png" alt="Modal Dialogs" height="28" /></picture>
+<picture><img src="./assets/html/gold-1f94dff0fbf8.png" alt="Declarative Commands" height="28" /></picture>
+<picture><img src="./assets/html/gold-e9f26da3b910.png" alt="Dialog Forms" height="28" /></picture>
+<picture><img src="./assets/html/gold-f0d2b8899ebf.png" alt="Escape Handling" height="28" /></picture>
+<picture><img src="./assets/html/gold-34c86405b621.png" alt="Focus Restoration" height="28" /></picture>
+<picture><img src="./assets/html/gold-bb677bfc2d84.png" alt="Semantic Landmarks" height="28" /></picture>
+<picture><img src="./assets/html/gold-f6cd090a4e84.png" alt="Heading Hierarchy" height="28" /></picture>
+<picture><img src="./assets/html/gold-db5fe32f593b.png" alt="Skip Links" height="28" /></picture>
+<picture><img src="./assets/html/gold-6978957ea953.png" alt="Form Labels" height="28" /></picture>
+<picture><img src="./assets/html/gold-6cd02dc793b1.png" alt="Accessible Names" height="28" /></picture>
+<picture><img src="./assets/html/gold-4d8d6d8a931d.png" alt="ARIA Descriptions" height="28" /></picture>
+<picture><img src="./assets/html/gold-63bc5f1910a7.png" alt="Keyboard Navigation" height="28" /></picture>
+<picture><img src="./assets/html/gold-cee0aca9fa82.png" alt="Focus Isolation" height="28" /></picture>
+<picture><img src="./assets/html/gold-fffd55e48ca7.png" alt="Accessibility Tree Inspection" height="28" /></picture>
+</p>
+
 ### 🧠 AI AGENT ENGINEERING
 
 <p align="left">
