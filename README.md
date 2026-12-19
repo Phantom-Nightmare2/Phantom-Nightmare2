@@ -126,6 +126,21 @@
 <picture><img src="./assets/c-development/gold-f9fafeef-21.png" alt="Lock-Free MPMC Ring Queues" height="28" /></picture>
 </p>
 
+### 💎 C++ DEVELOPMENT
+
+<p align="left">
+<picture><img src="./assets/cpp-development/gold-a3f9bb4543.png" alt="SBO · Rule of Five · Exception Safety" height="28" /></picture>
+<picture><img src="./assets/cpp-development/gold-02994ea589.png" alt="Move-Only Type Erasure · noexcept" height="28" /></picture>
+<picture><img src="./assets/cpp-development/gold-d717006954.png" alt="Generational Handles · ABA Prevention" height="28" /></picture>
+<picture><img src="./assets/cpp-development/gold-d14b89f70b.png" alt="Coroutines · RAII Generators" height="28" /></picture>
+<picture><img src="./assets/cpp-development/gold-8fcc95706b.png" alt="Atomic Snapshots · CAS Retries" height="28" /></picture>
+<picture><img src="./assets/cpp-development/gold-c283e119b3.png" alt="PMR · Memory Budgets &amp; Alignment" height="28" /></picture>
+<picture><img src="./assets/cpp-development/gold-16905eade9.png" alt="Canonical TLV Parsing &amp; Validation" height="28" /></picture>
+<picture><img src="./assets/cpp-development/gold-b47d2b5e06.png" alt="Thread-Safe LRU Caches" height="28" /></picture>
+<picture><img src="./assets/cpp-development/gold-2a52e957ff.png" alt="Streaming JSON · Unicode &amp; Nesting" height="28" /></picture>
+<picture><img src="./assets/cpp-development/gold-f77dd29668.png" alt="Lock-Free Stacks · Hazard Pointers" height="28" /></picture>
+</p>
+
 ### 🧠 AI AGENT ENGINEERING
 
 <p align="left">
