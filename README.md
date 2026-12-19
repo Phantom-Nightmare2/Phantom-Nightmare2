@@ -100,7 +100,7 @@
 <a href="#programming--data"><img src="./assets/programming-sqlite.svg" alt="SQLite" height="28" /></a>
 </p>
 
-### ❄️ C LANGUAGE DEVELOPMENT
+### ❄️ C言語
 
 <p align="left">
 <picture><img src="./assets/c-development/gold-85e25ef7-1.png" alt="C High-Speed Processing" height="28" /></picture>
@@ -161,7 +161,7 @@
 <picture><img src="./assets/skills/gold-8e80149266ab.png" alt="Linearizability" height="28" /></picture>
 </p>
 
-### ❄️ C++ DEVELOPMENT
+### ❄️ C++言語
 
 <p align="left">
 <picture><img src="./assets/skills/gold-c93d41ff565a.png" alt="Small Buffer Optimization" height="28" /></picture>
@@ -210,7 +210,7 @@
 <picture><img src="./assets/skills/gold-4d8854ff8baa.png" alt="Atomic Memory Ordering" height="28" /></picture>
 </p>
 
-### ❄️ C# DEVELOPMENT
+### ❄️ C#言語
 
 <p align="left">
 <picture><img src="./assets/skills/gold-4e7171c095af.png" alt="ReadOnlySequence" height="28" /></picture>
