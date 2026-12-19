@@ -114,46 +114,152 @@
 <picture><img src="./assets/c-development/gold-08512506-9.png" alt="C Library Integration" height="28" /></picture>
 <picture><img src="./assets/c-development/gold-06d9cf04-10.png" alt="C Audio Source Development" height="28" /></picture>
 <picture><img src="./assets/c-development/gold-5f0004ba-11.png" alt="C Texture / Material Development" height="28" /></picture>
-<picture><img src="./assets/c-development/gold-5960ff6f-12.png" alt="Binary Frames · Varints &amp; CRC32" height="28" /></picture>
-<picture><img src="./assets/c-development/gold-7733a215-13.png" alt="Fixed-Pool Memory Allocation" height="28" /></picture>
-<picture><img src="./assets/c-development/gold-b7758be2-14.png" alt="SPSC Rings · C11 Atomics" height="28" /></picture>
-<picture><img src="./assets/c-development/gold-5d4e6ac5-15.png" alt="Streaming UTF-8 · RFC 3629" height="28" /></picture>
-<picture><img src="./assets/c-development/gold-9e5522ae-16.png" alt="64-bit Math · Round to Even" height="28" /></picture>
-<picture><img src="./assets/c-development/gold-012392a2-17.png" alt="Crash-Safe File Transactions" height="28" /></picture>
-<picture><img src="./assets/c-development/gold-e9f81946-18.png" alt="DAG Validation · Topological Sort" height="28" /></picture>
-<picture><img src="./assets/c-development/gold-0a50fd7e-19.png" alt="Robin Hood Hashing · Deletion" height="28" /></picture>
-<picture><img src="./assets/c-development/gold-e2bf476f-20.png" alt="Streaming CSV Parsing" height="28" /></picture>
-<picture><img src="./assets/c-development/gold-f9fafeef-21.png" alt="Lock-Free MPMC Ring Queues" height="28" /></picture>
+<picture><img src="./assets/skills/gold-ea41aa7175df.png" alt="Binary Frame Parsing" height="28" /></picture>
+<picture><img src="./assets/skills/gold-b37b9e0d8be6.png" alt="Incremental Decoding" height="28" /></picture>
+<picture><img src="./assets/skills/gold-862756cc88f5.png" alt="Varint Encoding &amp; Decoding" height="28" /></picture>
+<picture><img src="./assets/skills/gold-6cd018fc653f.png" alt="CRC32" height="28" /></picture>
+<picture><img src="./assets/skills/gold-b9ce5df1c583.png" alt="Bounds Checking" height="28" /></picture>
+<picture><img src="./assets/skills/gold-0d5a62727c5c.png" alt="Fixed-Pool Allocation" height="28" /></picture>
+<picture><img src="./assets/skills/gold-bd971e690c21.png" alt="Memory Alignment" height="28" /></picture>
+<picture><img src="./assets/skills/gold-862b834e5fe7.png" alt="Block Splitting" height="28" /></picture>
+<picture><img src="./assets/skills/gold-15a05a894276.png" alt="Block Coalescing" height="28" /></picture>
+<picture><img src="./assets/skills/gold-4140e70a83db.png" alt="Double-Free Detection" height="28" /></picture>
+<picture><img src="./assets/skills/gold-2e46f30d07b3.png" alt="Safe Reallocation" height="28" /></picture>
+<picture><img src="./assets/skills/gold-3d0ab34b344d.png" alt="SPSC Ring Buffers" height="28" /></picture>
+<picture><img src="./assets/skills/gold-f1858f4acad8.png" alt="C11 Atomics" height="28" /></picture>
+<picture><img src="./assets/skills/gold-274135960249.png" alt="Acquire-Release Ordering" height="28" /></picture>
+<picture><img src="./assets/skills/gold-61ebcacb8272.png" alt="Counter Wraparound" height="28" /></picture>
+<picture><img src="./assets/skills/gold-3f85e1e64cbb.png" alt="Streaming UTF-8" height="28" /></picture>
+<picture><img src="./assets/skills/gold-ff345f66ff12.png" alt="RFC 3629 Validation" height="28" /></picture>
+<picture><img src="./assets/skills/gold-6d579382ff58.png" alt="Unicode Scalar Values" height="28" /></picture>
+<picture><img src="./assets/skills/gold-4ff74ecf95b8.png" alt="Error Offset Tracking" height="28" /></picture>
+<picture><img src="./assets/skills/gold-166a56aeb939.png" alt="64-bit Fixed-Width Arithmetic" height="28" /></picture>
+<picture><img src="./assets/skills/gold-a981a96fbd38.png" alt="Multiword Multiplication" height="28" /></picture>
+<picture><img src="./assets/skills/gold-5b7f25dd041a.png" alt="Overflow Checks" height="28" /></picture>
+<picture><img src="./assets/skills/gold-6797a1d11ce3.png" alt="Round to Even" height="28" /></picture>
+<picture><img src="./assets/skills/gold-e93869299cc1.png" alt="File Transactions" height="28" /></picture>
+<picture><img src="./assets/skills/gold-28012b4d7d56.png" alt="Short Write Handling" height="28" /></picture>
+<picture><img src="./assets/skills/gold-727fa8d66d8f.png" alt="EINTR Recovery" height="28" /></picture>
+<picture><img src="./assets/skills/gold-051b159fa421.png" alt="fsync" height="28" /></picture>
+<picture><img src="./assets/skills/gold-9c33123f05de.png" alt="Atomic Rename" height="28" /></picture>
+<picture><img src="./assets/skills/gold-e5da8803b8ad.png" alt="Directory Sync" height="28" /></picture>
+<picture><img src="./assets/skills/gold-525e2fd5bc26.png" alt="DAG Validation" height="28" /></picture>
+<picture><img src="./assets/skills/gold-d768e05ca669.png" alt="Cycle Detection" height="28" /></picture>
+<picture><img src="./assets/skills/gold-08bc0c1397ff.png" alt="Lexicographic Topological Sort" height="28" /></picture>
+<picture><img src="./assets/skills/gold-f9105cab162b.png" alt="Iterative Graph Traversal" height="28" /></picture>
+<picture><img src="./assets/skills/gold-5c6a5f947e17.png" alt="Robin Hood Hashing" height="28" /></picture>
+<picture><img src="./assets/skills/gold-dea467a902c6.png" alt="Collision Resolution" height="28" /></picture>
+<picture><img src="./assets/skills/gold-dc1f638b3ca9.png" alt="Backward-Shift Deletion" height="28" /></picture>
+<picture><img src="./assets/skills/gold-01c4d8f7c46d.png" alt="Key Ownership" height="28" /></picture>
+<picture><img src="./assets/skills/gold-a1ec2d344335.png" alt="Streaming CSV Parsing" height="28" /></picture>
+<picture><img src="./assets/skills/gold-59111ef72f98.png" alt="Finite State Machines" height="28" /></picture>
+<picture><img src="./assets/skills/gold-c2d4efa7c8db.png" alt="Quoted Fields" height="28" /></picture>
+<picture><img src="./assets/skills/gold-bcc428dde8bb.png" alt="Record Error Isolation" height="28" /></picture>
+<picture><img src="./assets/skills/gold-20769d616a9b.png" alt="Lock-Free MPMC Queues" height="28" /></picture>
+<picture><img src="./assets/skills/gold-0bb50a8db991.png" alt="Slot Sequence Numbers" height="28" /></picture>
+<picture><img src="./assets/skills/gold-a282c742bd63.png" alt="Compare-and-Swap" height="28" /></picture>
+<picture><img src="./assets/skills/gold-8e80149266ab.png" alt="Linearizability" height="28" /></picture>
 </p>
 
 ### ❄️ C++ DEVELOPMENT
 
 <p align="left">
-<picture><img src="./assets/cpp-development/gold-a3f9bb4543.png" alt="SBO · Rule of Five · Exception Safety" height="28" /></picture>
-<picture><img src="./assets/cpp-development/gold-02994ea589.png" alt="Move-Only Type Erasure · noexcept" height="28" /></picture>
-<picture><img src="./assets/cpp-development/gold-d717006954.png" alt="Generational Handles · ABA Prevention" height="28" /></picture>
-<picture><img src="./assets/cpp-development/gold-d14b89f70b.png" alt="Coroutines · RAII Generators" height="28" /></picture>
-<picture><img src="./assets/cpp-development/gold-8fcc95706b.png" alt="Atomic Snapshots · CAS Retries" height="28" /></picture>
-<picture><img src="./assets/cpp-development/gold-c283e119b3.png" alt="PMR · Memory Budgets &amp; Alignment" height="28" /></picture>
-<picture><img src="./assets/cpp-development/gold-16905eade9.png" alt="Canonical TLV Parsing &amp; Validation" height="28" /></picture>
-<picture><img src="./assets/cpp-development/gold-b47d2b5e06.png" alt="Thread-Safe LRU Caches" height="28" /></picture>
-<picture><img src="./assets/cpp-development/gold-2a52e957ff.png" alt="Streaming JSON · Unicode &amp; Nesting" height="28" /></picture>
-<picture><img src="./assets/cpp-development/gold-f77dd29668.png" alt="Lock-Free Stacks · Hazard Pointers" height="28" /></picture>
+<picture><img src="./assets/skills/gold-c93d41ff565a.png" alt="Small Buffer Optimization" height="28" /></picture>
+<picture><img src="./assets/skills/gold-af2c999127c0.png" alt="Rule of Five" height="28" /></picture>
+<picture><img src="./assets/skills/gold-3cde648e9986.png" alt="Copy &amp; Move Semantics" height="28" /></picture>
+<picture><img src="./assets/skills/gold-9170da0ac577.png" alt="Strong Exception Guarantee" height="28" /></picture>
+<picture><img src="./assets/skills/gold-2f9a39daf756.png" alt="Self-Aliasing" height="28" /></picture>
+<picture><img src="./assets/skills/gold-fbcb4501acd9.png" alt="Type Erasure" height="28" /></picture>
+<picture><img src="./assets/skills/gold-3028bdc4beee.png" alt="Move-Only Lambdas" height="28" /></picture>
+<picture><img src="./assets/skills/gold-b3d8d59105b1.png" alt="noexcept Moves" height="28" /></picture>
+<picture><img src="./assets/skills/gold-783190611cfc.png" alt="Object Lifetime" height="28" /></picture>
+<picture><img src="./assets/skills/gold-9a69a44c883b.png" alt="Generational Handles" height="28" /></picture>
+<picture><img src="./assets/skills/gold-feb79315157e.png" alt="ABA Prevention" height="28" /></picture>
+<picture><img src="./assets/skills/gold-f2988f7405a5.png" alt="Stale Handle Detection" height="28" /></picture>
+<picture><img src="./assets/skills/gold-dac5487262d8.png" alt="std::shared_mutex" height="28" /></picture>
+<picture><img src="./assets/skills/gold-3be08d2f10c9.png" alt="C++20 Coroutines" height="28" /></picture>
+<picture><img src="./assets/skills/gold-cf29b15af26c.png" alt="Lazy Generators" height="28" /></picture>
+<picture><img src="./assets/skills/gold-ead534fce394.png" alt="RAII" height="28" /></picture>
+<picture><img src="./assets/skills/gold-d1a7d455c8d3.png" alt="Coroutine Handles" height="28" /></picture>
+<picture><img src="./assets/skills/gold-07566d69b34e.png" alt="Exception Propagation" height="28" /></picture>
+<picture><img src="./assets/skills/gold-38b4c19f5d1d.png" alt="Atomic Shared Pointers" height="28" /></picture>
+<picture><img src="./assets/skills/gold-a5ee8986c698.png" alt="Immutable Snapshots" height="28" /></picture>
+<picture><img src="./assets/skills/gold-23e749043cdc.png" alt="CAS Retries" height="28" /></picture>
+<picture><img src="./assets/skills/gold-8e80149266ab.png" alt="Linearizability" height="28" /></picture>
+<picture><img src="./assets/skills/gold-8f9b25e99c1a.png" alt="PMR Memory Resources" height="28" /></picture>
+<picture><img src="./assets/skills/gold-6152ef297b47.png" alt="Allocation Budgets" height="28" /></picture>
+<picture><img src="./assets/skills/gold-bd971e690c21.png" alt="Memory Alignment" height="28" /></picture>
+<picture><img src="./assets/skills/gold-e9aa86721939.png" alt="Allocation Failure Handling" height="28" /></picture>
+<picture><img src="./assets/skills/gold-a610c0f0641e.png" alt="Canonical TLV Parsing" height="28" /></picture>
+<picture><img src="./assets/skills/gold-5f0129ec8a91.png" alt="std::span" height="28" /></picture>
+<picture><img src="./assets/skills/gold-663a7b38d8fd.png" alt="std::byte" height="28" /></picture>
+<picture><img src="./assets/skills/gold-b003b0800902.png" alt="CRC Validation" height="28" /></picture>
+<picture><img src="./assets/skills/gold-5c59dd3d9780.png" alt="Input Validation" height="28" /></picture>
+<picture><img src="./assets/skills/gold-0986e4a88cf5.png" alt="Thread-Safe LRU Cache" height="28" /></picture>
+<picture><img src="./assets/skills/gold-87777e2f3111.png" alt="std::list" height="28" /></picture>
+<picture><img src="./assets/skills/gold-19432655f293.png" alt="std::unordered_map" height="28" /></picture>
+<picture><img src="./assets/skills/gold-a3a386b388fd.png" alt="Hash Exception Safety" height="28" /></picture>
+<picture><img src="./assets/skills/gold-2dc6859e1337.png" alt="Streaming JSON Parsing" height="28" /></picture>
+<picture><img src="./assets/skills/gold-911e405d4934.png" alt="UTF-8 Validation" height="28" /></picture>
+<picture><img src="./assets/skills/gold-0a8760b634fa.png" alt="Surrogate Pairs" height="28" /></picture>
+<picture><img src="./assets/skills/gold-b04f72bcc422.png" alt="Nested Structures" height="28" /></picture>
+<picture><img src="./assets/skills/gold-9141e6376092.png" alt="Integer Overflow Checks" height="28" /></picture>
+<picture><img src="./assets/skills/gold-d395e51e3ed6.png" alt="Lock-Free Treiber Stack" height="28" /></picture>
+<picture><img src="./assets/skills/gold-d17146281007.png" alt="Hazard Pointers" height="28" /></picture>
+<picture><img src="./assets/skills/gold-3ea59ba3cf24.png" alt="Deferred Reclamation" height="28" /></picture>
+<picture><img src="./assets/skills/gold-4d8854ff8baa.png" alt="Atomic Memory Ordering" height="28" /></picture>
 </p>
 
 ### ❄️ C# DEVELOPMENT
 
 <p align="left">
-<picture><img src="./assets/csharp-development/gold-8e2fde741c.png" alt="ReadOnlySequence · CRC32 Frames" height="28" /></picture>
-<picture><img src="./assets/csharp-development/gold-0438f4bc12.png" alt="ArrayPool · Secure Buffer Handling" height="28" /></picture>
-<picture><img src="./assets/csharp-development/gold-1045c3072d.png" alt="Async FIFO · Keyed Concurrency" height="28" /></picture>
-<picture><img src="./assets/csharp-development/gold-5edd02bc6a.png" alt="Single-Flight Caching · TimeProvider" height="28" /></picture>
-<picture><img src="./assets/csharp-development/gold-18a0546c78.png" alt="ImmutableArray · Atomic CAS Updates" height="28" /></picture>
-<picture><img src="./assets/csharp-development/gold-ebc34f8ea9.png" alt="SafeHandle · Native Resource Lifetime" height="28" /></picture>
-<picture><img src="./assets/csharp-development/gold-473244a27a.png" alt="Utf8JsonReader · Stream Validation" height="28" /></picture>
-<picture><img src="./assets/csharp-development/gold-2f28729cca.png" alt="Crash-Safe Snapshots · Fault Injection" height="28" /></picture>
-<picture><img src="./assets/csharp-development/gold-ba830bdfa7.png" alt="DAG Editing · Topological Sort" height="28" /></picture>
-<picture><img src="./assets/csharp-development/gold-f84a9f062b.png" alt="Bounded MPMC · Interlocked &amp; Volatile" height="28" /></picture>
+<picture><img src="./assets/skills/gold-4e7171c095af.png" alt="ReadOnlySequence" height="28" /></picture>
+<picture><img src="./assets/skills/gold-6683768250a9.png" alt="Incremental Frame Parsing" height="28" /></picture>
+<picture><img src="./assets/skills/gold-a27db735f24f.png" alt="Canonical ULEB128" height="28" /></picture>
+<picture><img src="./assets/skills/gold-6cd018fc653f.png" alt="CRC32" height="28" /></picture>
+<picture><img src="./assets/skills/gold-e3be4d9e4c7c.png" alt="ArrayPool" height="28" /></picture>
+<picture><img src="./assets/skills/gold-d60c7575e4dd.png" alt="IBufferWriter" height="28" /></picture>
+<picture><img src="./assets/skills/gold-5ac7b489ae42.png" alt="Span" height="28" /></picture>
+<picture><img src="./assets/skills/gold-fa96f761a0ef.png" alt="Memory" height="28" /></picture>
+<picture><img src="./assets/skills/gold-5d573190a5a7.png" alt="Secure Buffer Clearing" height="28" /></picture>
+<picture><img src="./assets/skills/gold-71dd2fed5361.png" alt="Task" height="28" /></picture>
+<picture><img src="./assets/skills/gold-0c41166dbe47.png" alt="ValueTask" height="28" /></picture>
+<picture><img src="./assets/skills/gold-36e5f4ebaa0e.png" alt="SemaphoreSlim" height="28" /></picture>
+<picture><img src="./assets/skills/gold-eca19a7584c9.png" alt="Per-Key FIFO" height="28" /></picture>
+<picture><img src="./assets/skills/gold-86bcfed7da20.png" alt="Backpressure" height="28" /></picture>
+<picture><img src="./assets/skills/gold-e8eb13ecc56d.png" alt="CancellationToken" height="28" /></picture>
+<picture><img src="./assets/skills/gold-09bde247904f.png" alt="Single-Flight Caching" height="28" /></picture>
+<picture><img src="./assets/skills/gold-7539e1796948.png" alt="TimeProvider" height="28" /></picture>
+<picture><img src="./assets/skills/gold-6dbe38bbad89.png" alt="TTL Expiration" height="28" /></picture>
+<picture><img src="./assets/skills/gold-84a960b336bc.png" alt="Failure Retries" height="28" /></picture>
+<picture><img src="./assets/skills/gold-a35007954205.png" alt="ImmutableArray" height="28" /></picture>
+<picture><img src="./assets/skills/gold-53a8aeeff47e.png" alt="CompareExchange" height="28" /></picture>
+<picture><img src="./assets/skills/gold-0e0e38fe0ede.png" alt="Interlocked" height="28" /></picture>
+<picture><img src="./assets/skills/gold-8e80149266ab.png" alt="Linearizability" height="28" /></picture>
+<picture><img src="./assets/skills/gold-2a2c551dc2db.png" alt="SafeHandle" height="28" /></picture>
+<picture><img src="./assets/skills/gold-a23437b77079.png" alt="DangerousAddRef" height="28" /></picture>
+<picture><img src="./assets/skills/gold-7bcc1c42b082.png" alt="DangerousRelease" height="28" /></picture>
+<picture><img src="./assets/skills/gold-2130bf33b068.png" alt="Dispose" height="28" /></picture>
+<picture><img src="./assets/skills/gold-df0eddf96451.png" alt="Exception Safety" height="28" /></picture>
+<picture><img src="./assets/skills/gold-8ee11bd78945.png" alt="Utf8JsonReader" height="28" /></picture>
+<picture><img src="./assets/skills/gold-7cc6215534a9.png" alt="JsonReaderState" height="28" /></picture>
+<picture><img src="./assets/skills/gold-911e405d4934.png" alt="UTF-8 Validation" height="28" /></picture>
+<picture><img src="./assets/skills/gold-1b692a9e4c16.png" alt="Surrogate Validation" height="28" /></picture>
+<picture><img src="./assets/skills/gold-ca864168c3c5.png" alt="FileStream" height="28" /></picture>
+<picture><img src="./assets/skills/gold-9ea9f3af3672.png" alt="Durable Flush" height="28" /></picture>
+<picture><img src="./assets/skills/gold-8ca75023d801.png" alt="Crash Recovery" height="28" /></picture>
+<picture><img src="./assets/skills/gold-2dfbe5cef74b.png" alt="Fault Injection" height="28" /></picture>
+<picture><img src="./assets/skills/gold-dbb09599179c.png" alt="Snapshot Persistence" height="28" /></picture>
+<picture><img src="./assets/skills/gold-b869502e6979.png" alt="DAG Editing" height="28" /></picture>
+<picture><img src="./assets/skills/gold-d768e05ca669.png" alt="Cycle Detection" height="28" /></picture>
+<picture><img src="./assets/skills/gold-d5124bdbb61a.png" alt="Kahn’s Algorithm" height="28" /></picture>
+<picture><img src="./assets/skills/gold-91769fa5c1ba.png" alt="PriorityQueue" height="28" /></picture>
+<picture><img src="./assets/skills/gold-d9c28958e7d7.png" alt="Topological Sort" height="28" /></picture>
+<picture><img src="./assets/skills/gold-c67b2cb8b452.png" alt="Bounded MPMC Queues" height="28" /></picture>
+<picture><img src="./assets/skills/gold-a6913d6a97f2.png" alt="Volatile" height="28" /></picture>
+<picture><img src="./assets/skills/gold-b5c716424556.png" alt="C# Memory Model" height="28" /></picture>
+<picture><img src="./assets/skills/gold-34f9499b4433.png" alt="Slot Generations" height="28" /></picture>
+<picture><img src="./assets/skills/gold-7fe1b694646f.png" alt="GC Lifetime Management" height="28" /></picture>
 </p>
 
 ### 🧠 AI AGENT ENGINEERING
