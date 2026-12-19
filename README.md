@@ -585,6 +585,103 @@
 <picture><img src="./assets/html/gold-fffd55e48ca7.png" alt="Accessibility Tree Inspection" height="28" /></picture>
 </p>
 
+### ❄️ JavaScript言語
+
+<p align="left">
+<picture><img src="./assets/js/gold-66736e9fa8c3.png" alt="Proxy Traps" height="28" /></picture>
+<picture><img src="./assets/js/gold-43e3e74f116c.png" alt="Proxy Invariants" height="28" /></picture>
+<picture><img src="./assets/js/gold-f4bc07c865c7.png" alt="Property Descriptors" height="28" /></picture>
+<picture><img src="./assets/js/gold-b7b7eb58583f.png" alt="Reflect.get" height="28" /></picture>
+<picture><img src="./assets/js/gold-39c47ba0e37e.png" alt="Reflect.set" height="28" /></picture>
+<picture><img src="./assets/js/gold-846fec54f7ed.png" alt="Reflect.ownKeys" height="28" /></picture>
+<picture><img src="./assets/js/gold-7be3b42fba96.png" alt="Receiver Binding" height="28" /></picture>
+<picture><img src="./assets/js/gold-d728d5a71d9d.png" alt="Private Brand Checks" height="28" /></picture>
+<picture><img src="./assets/js/gold-3883fa9e0cd8.png" alt="Strict Mode" height="28" /></picture>
+<picture><img src="./assets/js/gold-3044c9ef0d4f.png" alt="Iterator Protocol" height="28" /></picture>
+<picture><img src="./assets/js/gold-322f8f2dd22a.png" alt="Symbol.iterator" height="28" /></picture>
+<picture><img src="./assets/js/gold-a908c007bfc3.png" alt="Lazy Iteration" height="28" /></picture>
+<picture><img src="./assets/js/gold-97f8aabc747f.png" alt="Strict Zip" height="28" /></picture>
+<picture><img src="./assets/js/gold-e5f85633830f.png" alt="IteratorClose" height="28" /></picture>
+<picture><img src="./assets/js/gold-6322cb8a3eb8.png" alt="Early Termination" height="28" /></picture>
+<picture><img src="./assets/js/gold-7e06fef6d435.png" alt="Exception Precedence" height="28" /></picture>
+<picture><img src="./assets/js/gold-01af66c05699.png" alt="Resource Cleanup" height="28" /></picture>
+<picture><img src="./assets/js/gold-352236269b7e.png" alt="Promise Resolution" height="28" /></picture>
+<picture><img src="./assets/js/gold-e4d37873798a.png" alt="Thenable Assimilation" height="28" /></picture>
+<picture><img src="./assets/js/gold-e9370a765958.png" alt="Microtask Ordering" height="28" /></picture>
+<picture><img src="./assets/js/gold-effa74dd464e.png" alt="queueMicrotask" height="28" /></picture>
+<picture><img src="./assets/js/gold-eeff43ec5638.png" alt="Promise Reactions" height="28" /></picture>
+<picture><img src="./assets/js/gold-a177951e7a97.png" alt="Async / Await" height="28" /></picture>
+<picture><img src="./assets/js/gold-2f1eab93acf4.png" alt="Single Settlement" height="28" /></picture>
+<picture><img src="./assets/js/gold-0f1f83668a03.png" alt="Rejection Handling" height="28" /></picture>
+<picture><img src="./assets/js/gold-abda838313f0.png" alt="ES Modules" height="28" /></picture>
+<picture><img src="./assets/js/gold-e1c8fd127dfd.png" alt="Module Linking" height="28" /></picture>
+<picture><img src="./assets/js/gold-74415ce9a851.png" alt="Evaluation Order" height="28" /></picture>
+<picture><img src="./assets/js/gold-76936c439a23.png" alt="Circular Dependencies" height="28" /></picture>
+<picture><img src="./assets/js/gold-add311a6a759.png" alt="Live Bindings" height="28" /></picture>
+<picture><img src="./assets/js/gold-d8a9d68ada04.png" alt="Temporal Dead Zone" height="28" /></picture>
+<picture><img src="./assets/js/gold-daae188518dd.png" alt="Top-Level Await" height="28" /></picture>
+<picture><img src="./assets/js/gold-9d47b61ec7c7.png" alt="Dynamic Imports" height="28" /></picture>
+<picture><img src="./assets/js/gold-7b88bd86ff76.png" alt="DAG Scheduling" height="28" /></picture>
+<picture><img src="./assets/js/gold-b6edb8a8e0ca.png" alt="Dependency Validation" height="28" /></picture>
+<picture><img src="./assets/js/gold-1714f2356680.png" alt="Cycle Detection" height="28" /></picture>
+<picture><img src="./assets/js/gold-f6d6ea89591e.png" alt="Kahn’s Algorithm" height="28" /></picture>
+<picture><img src="./assets/js/gold-f1afea4fd903.png" alt="Priority Heaps" height="28" /></picture>
+<picture><img src="./assets/js/gold-9d329519a7c4.png" alt="Concurrency Limits" height="28" /></picture>
+<picture><img src="./assets/js/gold-c8192e2f6645.png" alt="Ordered Results" height="28" /></picture>
+<picture><img src="./assets/js/gold-9fb17eebc129.png" alt="Failure Propagation" height="28" /></picture>
+<picture><img src="./assets/js/gold-c0352331ac48.png" alt="AbortSignal" height="28" /></picture>
+<picture><img src="./assets/js/gold-1695e1d1f204.png" alt="Binary Frame Encoding" height="28" /></picture>
+<picture><img src="./assets/js/gold-14daf345513a.png" alt="Binary Frame Decoding" height="28" /></picture>
+<picture><img src="./assets/js/gold-3368da0147c3.png" alt="BigInt" height="28" /></picture>
+<picture><img src="./assets/js/gold-5079a03925e8.png" alt="DataView" height="28" /></picture>
+<picture><img src="./assets/js/gold-892836999951.png" alt="Uint8Array" height="28" /></picture>
+<picture><img src="./assets/js/gold-6f14b1a218be.png" alt="Byte Offsets" height="28" /></picture>
+<picture><img src="./assets/js/gold-451fbf90510a.png" alt="Bounds Checking" height="28" /></picture>
+<picture><img src="./assets/js/gold-501dacc70a61.png" alt="Mixed Endianness" height="28" /></picture>
+<picture><img src="./assets/js/gold-e9060fb0a13e.png" alt="TextEncoder" height="28" /></picture>
+<picture><img src="./assets/js/gold-5731b2449b77.png" alt="TextDecoder" height="28" /></picture>
+<picture><img src="./assets/js/gold-e8524778e1c2.png" alt="XOR Checksums" height="28" /></picture>
+<picture><img src="./assets/js/gold-1531e6629e54.png" alt="Graph Serialization" height="28" /></picture>
+<picture><img src="./assets/js/gold-0d59293b6c9b.png" alt="Cyclic References" height="28" /></picture>
+<picture><img src="./assets/js/gold-eb531b669d23.png" alt="Shared Object Identity" height="28" /></picture>
+<picture><img src="./assets/js/gold-4fdb278f935e.png" alt="Map" height="28" /></picture>
+<picture><img src="./assets/js/gold-6d50cf6a7e73.png" alt="Set" height="28" /></picture>
+<picture><img src="./assets/js/gold-e88094b1fc76.png" alt="Sparse Arrays" height="28" /></picture>
+<picture><img src="./assets/js/gold-053b9b385035.png" alt="Null Prototypes" height="28" /></picture>
+<picture><img src="./assets/js/gold-8aa351c11104.png" alt="Special Numeric Values" height="28" /></picture>
+<picture><img src="./assets/js/gold-55bb83162d83.png" alt="Reference Validation" height="28" /></picture>
+<picture><img src="./assets/js/gold-2b8b0fea1f85.png" alt="Safe Deserialization" height="28" /></picture>
+<picture><img src="./assets/js/gold-fd97bbefea85.png" alt="Streaming Tokenization" height="28" /></picture>
+<picture><img src="./assets/js/gold-50b7292f1115.png" alt="Finite State Machines" height="28" /></picture>
+<picture><img src="./assets/js/gold-1333e6773b09.png" alt="UTF-16 Code Units" height="28" /></picture>
+<picture><img src="./assets/js/gold-04db09434d11.png" alt="Surrogate Pairs" height="28" /></picture>
+<picture><img src="./assets/js/gold-531acfcf2288.png" alt="NFC Normalization" height="28" /></picture>
+<picture><img src="./assets/js/gold-3eb74a9bae39.png" alt="Chunk Boundaries" height="28" /></picture>
+<picture><img src="./assets/js/gold-926d1f2b8061.png" alt="Quoted Fields" height="28" /></picture>
+<picture><img src="./assets/js/gold-f8207aa6914d.png" alt="Escaped Quotes" height="28" /></picture>
+<picture><img src="./assets/js/gold-0fd32255d569.png" alt="DOM Event Propagation" height="28" /></picture>
+<picture><img src="./assets/js/gold-2b597e0bc1b6.png" alt="Event Capture" height="28" /></picture>
+<picture><img src="./assets/js/gold-89113b06c032.png" alt="Event Bubbling" height="28" /></picture>
+<picture><img src="./assets/js/gold-4885538d4f57.png" alt="Shadow DOM" height="28" /></picture>
+<picture><img src="./assets/js/gold-f9690d872096.png" alt="Event Retargeting" height="28" /></picture>
+<picture><img src="./assets/js/gold-299a1d83dfd8.png" alt="composedPath()" height="28" /></picture>
+<picture><img src="./assets/js/gold-f1c3590c6e53.png" alt="CustomEvent" height="28" /></picture>
+<picture><img src="./assets/js/gold-7d52978238ef.png" alt="WeakMap" height="28" /></picture>
+<picture><img src="./assets/js/gold-fb2d3ea867d3.png" alt="AbortController" height="28" /></picture>
+<picture><img src="./assets/js/gold-6192ea23a22c.png" alt="Listener Cleanup" height="28" /></picture>
+<picture><img src="./assets/js/gold-7861409d1310.png" alt="Idempotent Disposal" height="28" /></picture>
+<picture><img src="./assets/js/gold-76634f87e420.png" alt="Transactional State" height="28" /></picture>
+<picture><img src="./assets/js/gold-eb97e9463d98.png" alt="Input Validation" height="28" /></picture>
+<picture><img src="./assets/js/gold-669eae44a498.png" alt="Revision Checks" height="28" /></picture>
+<picture><img src="./assets/js/gold-f5571a69d19d.png" alt="Compare-and-Swap" height="28" /></picture>
+<picture><img src="./assets/js/gold-ecfb6bd11df4.png" alt="Undo / Redo" height="28" /></picture>
+<picture><img src="./assets/js/gold-13e30c5612e6.png" alt="Request Generations" height="28" /></picture>
+<picture><img src="./assets/js/gold-ffe24f28c063.png" alt="Stale Response Handling" height="28" /></picture>
+<picture><img src="./assets/js/gold-08b5bda8206d.png" alt="Conflict Detection" height="28" /></picture>
+<picture><img src="./assets/js/gold-798cc58fd193.png" alt="Versioned JSON Export" height="28" /></picture>
+<picture><img src="./assets/js/gold-124ded8ca182.png" alt="Atomic JSON Import" height="28" /></picture>
+</p>
+
 ### 🧠 AI AGENT ENGINEERING
 
 <p align="left">
