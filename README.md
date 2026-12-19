@@ -262,6 +262,78 @@
 <picture><img src="./assets/skills/gold-7fe1b694646f.png" alt="GC Lifetime Management" height="28" /></picture>
 </p>
 
+### ❄️ Python言語
+
+<p align="left">
+<picture><img src="./assets/python/gold-51358b2ce043.png" alt="Buffer Protocol" height="28" /></picture>
+<picture><img src="./assets/python/gold-57fa26b93dc4.png" alt="memoryview" height="28" /></picture>
+<picture><img src="./assets/python/gold-d6eb6a87a926.png" alt="Incremental Frame Parsing" height="28" /></picture>
+<picture><img src="./assets/python/gold-00f346c404fa.png" alt="Canonical ULEB128" height="28" /></picture>
+<picture><img src="./assets/python/gold-7139a0fc50dc.png" alt="CRC32" height="28" /></picture>
+<picture><img src="./assets/python/gold-a0f7ee38a8d1.png" alt="Finite State Machines" height="28" /></picture>
+<picture><img src="./assets/python/gold-1b5f050d0d58.png" alt="asyncio.Task" height="28" /></picture>
+<picture><img src="./assets/python/gold-384a628b8b33.png" alt="asyncio.Future" height="28" /></picture>
+<picture><img src="./assets/python/gold-899e988c297a.png" alt="asyncio.Semaphore" height="28" /></picture>
+<picture><img src="./assets/python/gold-df1787fc650d.png" alt="Per-Key FIFO" height="28" /></picture>
+<picture><img src="./assets/python/gold-dd731e3e7906.png" alt="Backpressure" height="28" /></picture>
+<picture><img src="./assets/python/gold-50f02f9ad4bd.png" alt="Cancellation Handling" height="28" /></picture>
+<picture><img src="./assets/python/gold-b0b03f154b7b.png" alt="asyncio.shield" height="28" /></picture>
+<picture><img src="./assets/python/gold-9f5b436301b7.png" alt="AST Parsing" height="28" /></picture>
+<picture><img src="./assets/python/gold-325f22ca3975.png" alt="AST Node Allowlisting" height="28" /></picture>
+<picture><img src="./assets/python/gold-004cbb02e475.png" alt="Expression Evaluation" height="28" /></picture>
+<picture><img src="./assets/python/gold-2c4f30589d48.png" alt="Execution Limits" height="28" /></picture>
+<picture><img src="./assets/python/gold-9a1458b2a196.png" alt="Integer Size Limits" height="28" /></picture>
+<picture><img src="./assets/python/gold-31184637d673.png" alt="SQLite WAL" height="28" /></picture>
+<picture><img src="./assets/python/gold-b431c7b9724c.png" alt="BEGIN IMMEDIATE" height="28" /></picture>
+<picture><img src="./assets/python/gold-3b1fd862763b.png" alt="Commit &amp; Rollback" height="28" /></picture>
+<picture><img src="./assets/python/gold-cb95e97dcca3.png" alt="Idempotency Keys" height="28" /></picture>
+<picture><img src="./assets/python/gold-e67132badc36.png" alt="Unique Constraints" height="28" /></picture>
+<picture><img src="./assets/python/gold-2effe077e835.png" alt="Process Contention" height="28" /></picture>
+<picture><img src="./assets/python/gold-cdff3f4803d2.png" alt="SQLite Integrity Checks" height="28" /></picture>
+<picture><img src="./assets/python/gold-16c17450efe9.png" alt="Multiprocessing" height="28" /></picture>
+<picture><img src="./assets/python/gold-712c7129b5d8.png" alt="Shared Memory" height="28" /></picture>
+<picture><img src="./assets/python/gold-e90235597b97.png" alt="SPSC Ring Buffers" height="28" /></picture>
+<picture><img src="./assets/python/gold-e4d9a56a08f3.png" alt="Process Synchronization" height="28" /></picture>
+<picture><img src="./assets/python/gold-26c4908454d3.png" alt="Binary Packing" height="28" /></picture>
+<picture><img src="./assets/python/gold-dc463f8dd064.png" alt="Resource Cleanup" height="28" /></picture>
+<picture><img src="./assets/python/gold-ba4f8f40eb0c.png" alt="Descriptors" height="28" /></picture>
+<picture><img src="./assets/python/gold-d8e256e0188d.png" alt="Metaclasses" height="28" /></picture>
+<picture><img src="./assets/python/gold-4077083bb4a9.png" alt="Method Resolution Order" height="28" /></picture>
+<picture><img src="./assets/python/gold-4eefc0391080.png" alt="__set_name__" height="28" /></picture>
+<picture><img src="./assets/python/gold-d8d3741c2f93.png" alt="__slots__" height="28" /></picture>
+<picture><img src="./assets/python/gold-bc6f9313ffe5.png" alt="Immutable Snapshots" height="28" /></picture>
+<picture><img src="./assets/python/gold-9857db081656.png" alt="Atomic Batch Updates" height="28" /></picture>
+<picture><img src="./assets/python/gold-c77d78efb761.png" alt="threading.RLock" height="28" /></picture>
+<picture><img src="./assets/python/gold-9a60546d0adf.png" alt="External Merge Sort" height="28" /></picture>
+<picture><img src="./assets/python/gold-34784da95f57.png" alt="JSON Lines" height="28" /></picture>
+<picture><img src="./assets/python/gold-a3ae72456d78.png" alt="Stable Sorting" height="28" /></picture>
+<picture><img src="./assets/python/gold-c7407a07558f.png" alt="heapq.merge" height="28" /></picture>
+<picture><img src="./assets/python/gold-b93e7d61ee57.png" alt="Bounded Memory" height="28" /></picture>
+<picture><img src="./assets/python/gold-175dacc44a08.png" alt="fsync" height="28" /></picture>
+<picture><img src="./assets/python/gold-c6bf91ccbd17.png" alt="Atomic File Replacement" height="28" /></picture>
+<picture><img src="./assets/python/gold-c1cf627da832.png" alt="ZIP Validation" height="28" /></picture>
+<picture><img src="./assets/python/gold-3aa66f19b017.png" alt="Path Traversal Prevention" height="28" /></picture>
+<picture><img src="./assets/python/gold-a538c7851ee2.png" alt="Symlink Rejection" height="28" /></picture>
+<picture><img src="./assets/python/gold-819cc70df224.png" alt="Decompression Limits" height="28" /></picture>
+<picture><img src="./assets/python/gold-1dfcb4d4e3d4.png" alt="Staged Extraction" height="28" /></picture>
+<picture><img src="./assets/python/gold-e4a943e03183.png" alt="JSON Pointer · RFC 6901" height="28" /></picture>
+<picture><img src="./assets/python/gold-8c5bec8ef129.png" alt="JSON Patch" height="28" /></picture>
+<picture><img src="./assets/python/gold-ebbd35f7ab91.png" alt="Deep Copy" height="28" /></picture>
+<picture><img src="./assets/python/gold-37464afacb60.png" alt="Type-Strict Comparison" height="28" /></picture>
+<picture><img src="./assets/python/gold-74c5fc158cae.png" alt="Patch Rollback" height="28" /></picture>
+<picture><img src="./assets/python/gold-7de21b560abb.png" alt="DAG Validation" height="28" /></picture>
+<picture><img src="./assets/python/gold-b76a5512544b.png" alt="Cycle Detection" height="28" /></picture>
+<picture><img src="./assets/python/gold-346bb3a8beb0.png" alt="Kahn’s Algorithm" height="28" /></picture>
+<picture><img src="./assets/python/gold-5126fe89e573.png" alt="Dependency Scheduling" height="28" /></picture>
+<picture><img src="./assets/python/gold-e0b6d91f5384.png" alt="Concurrency Limits" height="28" /></picture>
+<picture><img src="./assets/python/gold-7d6241d34052.png" alt="Failure Propagation" height="28" /></picture>
+<picture><img src="./assets/python/gold-4c7f96f53487.png" alt="Task Cancellation" height="28" /></picture>
+<picture><img src="./assets/python/gold-a7c1138af559.png" alt="Atomic Result Publication" height="28" /></picture>
+<picture><img src="./assets/python/gold-d55001f88d27.png" alt="unittest" height="28" /></picture>
+<picture><img src="./assets/python/gold-42471fcff370.png" alt="Async Unit Testing" height="28" /></picture>
+<picture><img src="./assets/python/gold-ae5e28597798.png" alt="tracemalloc" height="28" /></picture>
+</p>
+
 ### 🧠 AI AGENT ENGINEERING
 
 <p align="left">
