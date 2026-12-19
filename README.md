@@ -103,27 +103,27 @@
 ### 💎 C LANGUAGE DEVELOPMENT
 
 <p align="left">
-<picture><img src="./assets/c-development/skill-1.png?v=85e25ef7f0" alt="C High-Speed Processing" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-2.png?v=b141e15989" alt="C Programming Object Development" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-3.png?v=48e4a34b02" alt="C System Development / CAD Software" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-4.png?v=df1a15674a" alt="C Coordinate / Vector Calculations" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-5.png?v=4678dbcd47" alt="C Memory Handling" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-6.png?v=207b73495b" alt="C Array Processing" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-7.png?v=6eaa32e3d7" alt="C File I/O" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-8.png?v=185a3c90a2" alt="C Windows API Integration" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-9.png?v=085125069e" alt="C Library Integration" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-10.png?v=06d9cf046e" alt="C Audio Source Development" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-11.png?v=5f0004ba52" alt="C Texture / Material Development" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-12.png" alt="Binary Frames · Varints &amp; CRC32" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-13.png" alt="Fixed-Pool Memory Allocation" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-14.png" alt="SPSC Rings · C11 Atomics" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-15.png" alt="Streaming UTF-8 · RFC 3629" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-16.png" alt="64-bit Math · Round to Even" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-17.png" alt="Crash-Safe File Transactions" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-18.png" alt="DAG Validation · Topological Sort" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-19.png" alt="Robin Hood Hashing · Deletion" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-20.png" alt="Streaming CSV Parsing" height="28" /></picture>
-<picture><img src="./assets/c-development/skill-21.png" alt="Lock-Free MPMC Ring Queues" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-85e25ef7-1.png" alt="C High-Speed Processing" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-b141e159-2.png" alt="C Programming Object Development" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-48e4a34b-3.png" alt="C System Development / CAD Software" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-df1a1567-4.png" alt="C Coordinate / Vector Calculations" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-4678dbcd-5.png" alt="C Memory Handling" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-207b7349-6.png" alt="C Array Processing" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-6eaa32e3-7.png" alt="C File I/O" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-185a3c90-8.png" alt="C Windows API Integration" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-08512506-9.png" alt="C Library Integration" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-06d9cf04-10.png" alt="C Audio Source Development" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-5f0004ba-11.png" alt="C Texture / Material Development" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-5960ff6f-12.png" alt="Binary Frames · Varints &amp; CRC32" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-7733a215-13.png" alt="Fixed-Pool Memory Allocation" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-b7758be2-14.png" alt="SPSC Rings · C11 Atomics" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-5d4e6ac5-15.png" alt="Streaming UTF-8 · RFC 3629" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-9e5522ae-16.png" alt="64-bit Math · Round to Even" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-012392a2-17.png" alt="Crash-Safe File Transactions" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-e9f81946-18.png" alt="DAG Validation · Topological Sort" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-0a50fd7e-19.png" alt="Robin Hood Hashing · Deletion" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-e2bf476f-20.png" alt="Streaming CSV Parsing" height="28" /></picture>
+<picture><img src="./assets/c-development/gold-f9fafeef-21.png" alt="Lock-Free MPMC Ring Queues" height="28" /></picture>
 </p>
 
 ### 🧠 AI AGENT ENGINEERING
