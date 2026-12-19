@@ -21,7 +21,7 @@
     <td align="center" valign="middle"><a href="#core-programming-languages"><img src="./assets/powershell-sapphire-nameplate.png?v=332ff8b8" alt="PowerShell" width="197" /></a></td>
     <td align="center" valign="middle"><a href="#core-programming-languages"><img src="./assets/css-sapphire-nameplate.png?v=5fb9d8c2" alt="CSS" width="197" /></a></td>
     <td align="center" valign="middle"><a href="#core-programming-languages"><img src="./assets/html-sapphire-nameplate.png?v=15000bc5" alt="HTML" width="197" /></a></td>
-    <td align="center" valign="middle"><a href="#core-programming-languages"><img src="./assets/javascript-royal-gold-badge.webp" alt="JavaScript badge with original Phantom Nightmare royal gold JS crest" title="Original Phantom Nightmare JavaScript skill badge (unofficial)" width="245" height="70" /></a></td>
+    <td align="center" valign="middle"><a href="#core-programming-languages"><img src="./assets/javascript-sapphire-nameplate.png?v=6c7a2f38" alt="JavaScript" width="197" /></a></td>
   </tr>
   <tr>
     <td align="center" valign="top" height="78">&nbsp;<br>&nbsp;<br>&nbsp;</td>
