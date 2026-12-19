@@ -103,17 +103,32 @@
 ### 💎 C LANGUAGE DEVELOPMENT
 
 <p align="left">
-<a href="#programming--data"><img src="https://img.shields.io/badge/C%20High--Speed%20Processing-155E9A?style=for-the-badge" alt="C High-Speed Processing" /></a>
-<a href="#programming--data"><img src="https://img.shields.io/badge/C%20Programming%20Object%20Development-155E9A?style=for-the-badge" alt="C Programming Object Development" /></a>
-<a href="#programming--data"><img src="https://img.shields.io/badge/C%20System%20Development%20%2F%20CAD%20Software-155E9A?style=for-the-badge" alt="C System Development / CAD Software" /></a>
-<a href="#programming--data"><img src="https://img.shields.io/badge/C%20Coordinate%20%2F%20Vector%20Calculations-155E9A?style=for-the-badge" alt="C Coordinate / Vector Calculations" /></a>
-<a href="#programming--data"><img src="https://img.shields.io/badge/C%20Memory%20Handling-155E9A?style=for-the-badge" alt="C Memory Handling" /></a>
-<a href="#programming--data"><img src="https://img.shields.io/badge/C%20Array%20Processing-155E9A?style=for-the-badge" alt="C Array Processing" /></a>
-<a href="#programming--data"><img src="https://img.shields.io/badge/C%20File%20I%2FO-155E9A?style=for-the-badge" alt="C File I/O" /></a>
-<a href="#programming--data"><img src="https://img.shields.io/badge/C%20Windows%20API%20Integration-155E9A?style=for-the-badge" alt="C Windows API Integration" /></a>
-<a href="#programming--data"><img src="https://img.shields.io/badge/C%20Library%20Integration-155E9A?style=for-the-badge" alt="C Library Integration" /></a>
-<a href="#programming--data"><img src="https://img.shields.io/badge/C%20Audio%20Source%20Development-155E9A?style=for-the-badge" alt="C Audio Source Development" /></a>
-<a href="#programming--data"><img src="https://img.shields.io/badge/C%20Texture%20%2F%20Material%20Development-155E9A?style=for-the-badge" alt="C Texture / Material Development" /></a>
+<a href="#programming--data"><img src="./assets/c-development/skill-1.png" alt="C High-Speed Processing" height="28" /></a>
+<a href="#programming--data"><img src="./assets/c-development/skill-2.png" alt="C Programming Object Development" height="28" /></a>
+<a href="#programming--data"><img src="./assets/c-development/skill-3.png" alt="C System Development / CAD Software" height="28" /></a>
+<a href="#programming--data"><img src="./assets/c-development/skill-4.png" alt="C Coordinate / Vector Calculations" height="28" /></a>
+<a href="#programming--data"><img src="./assets/c-development/skill-5.png" alt="C Memory Handling" height="28" /></a>
+<a href="#programming--data"><img src="./assets/c-development/skill-6.png" alt="C Array Processing" height="28" /></a>
+<a href="#programming--data"><img src="./assets/c-development/skill-7.png" alt="C File I/O" height="28" /></a>
+<a href="#programming--data"><img src="./assets/c-development/skill-8.png" alt="C Windows API Integration" height="28" /></a>
+<a href="#programming--data"><img src="./assets/c-development/skill-9.png" alt="C Library Integration" height="28" /></a>
+<a href="#programming--data"><img src="./assets/c-development/skill-10.png" alt="C Audio Source Development" height="28" /></a>
+<a href="#programming--data"><img src="./assets/c-development/skill-11.png" alt="C Texture / Material Development" height="28" /></a>
+</p>
+
+**[★★FREYJA · C17 Hell-Level Test](https://github.com/Phantom-Nightmare2/AI-Integration-Test/blob/main/Agent-Test-Repository/Client-Order-%E2%98%85%E2%98%85FREYJA/%E2%98%85%E2%98%85FREYJA-C-Hell-Level-10-Questions.md)** — Skills covered by the 10 challenges for the AI agent I developed.
+
+<p align="left">
+<a href="https://github.com/Phantom-Nightmare2/AI-Integration-Test/blob/main/Agent-Test-Repository/Client-Order-%E2%98%85%E2%98%85FREYJA/%E2%98%85%E2%98%85FREYJA-C-Hell-Level-10-Questions.md"><img src="./assets/c-development/freyja-q01.png" alt="Binary Frames · Varints &amp; CRC32" height="28" /></a>
+<a href="https://github.com/Phantom-Nightmare2/AI-Integration-Test/blob/main/Agent-Test-Repository/Client-Order-%E2%98%85%E2%98%85FREYJA/%E2%98%85%E2%98%85FREYJA-C-Hell-Level-10-Questions.md"><img src="./assets/c-development/freyja-q02.png" alt="Fixed-Pool Memory Allocation" height="28" /></a>
+<a href="https://github.com/Phantom-Nightmare2/AI-Integration-Test/blob/main/Agent-Test-Repository/Client-Order-%E2%98%85%E2%98%85FREYJA/%E2%98%85%E2%98%85FREYJA-C-Hell-Level-10-Questions.md"><img src="./assets/c-development/freyja-q03.png" alt="SPSC Rings · C11 Atomics" height="28" /></a>
+<a href="https://github.com/Phantom-Nightmare2/AI-Integration-Test/blob/main/Agent-Test-Repository/Client-Order-%E2%98%85%E2%98%85FREYJA/%E2%98%85%E2%98%85FREYJA-C-Hell-Level-10-Questions.md"><img src="./assets/c-development/freyja-q04.png" alt="Streaming UTF-8 · RFC 3629" height="28" /></a>
+<a href="https://github.com/Phantom-Nightmare2/AI-Integration-Test/blob/main/Agent-Test-Repository/Client-Order-%E2%98%85%E2%98%85FREYJA/%E2%98%85%E2%98%85FREYJA-C-Hell-Level-10-Questions.md"><img src="./assets/c-development/freyja-q05.png" alt="64-bit Math · Round to Even" height="28" /></a>
+<a href="https://github.com/Phantom-Nightmare2/AI-Integration-Test/blob/main/Agent-Test-Repository/Client-Order-%E2%98%85%E2%98%85FREYJA/%E2%98%85%E2%98%85FREYJA-C-Hell-Level-10-Questions.md"><img src="./assets/c-development/freyja-q06.png" alt="Crash-Safe File Transactions" height="28" /></a>
+<a href="https://github.com/Phantom-Nightmare2/AI-Integration-Test/blob/main/Agent-Test-Repository/Client-Order-%E2%98%85%E2%98%85FREYJA/%E2%98%85%E2%98%85FREYJA-C-Hell-Level-10-Questions.md"><img src="./assets/c-development/freyja-q07.png" alt="DAG Validation · Topological Sort" height="28" /></a>
+<a href="https://github.com/Phantom-Nightmare2/AI-Integration-Test/blob/main/Agent-Test-Repository/Client-Order-%E2%98%85%E2%98%85FREYJA/%E2%98%85%E2%98%85FREYJA-C-Hell-Level-10-Questions.md"><img src="./assets/c-development/freyja-q08.png" alt="Robin Hood Hashing · Deletion" height="28" /></a>
+<a href="https://github.com/Phantom-Nightmare2/AI-Integration-Test/blob/main/Agent-Test-Repository/Client-Order-%E2%98%85%E2%98%85FREYJA/%E2%98%85%E2%98%85FREYJA-C-Hell-Level-10-Questions.md"><img src="./assets/c-development/freyja-q09.png" alt="Streaming CSV Parsing" height="28" /></a>
+<a href="https://github.com/Phantom-Nightmare2/AI-Integration-Test/blob/main/Agent-Test-Repository/Client-Order-%E2%98%85%E2%98%85FREYJA/%E2%98%85%E2%98%85FREYJA-C-Hell-Level-10-Questions.md"><img src="./assets/c-development/freyja-q10.png" alt="Lock-Free MPMC Ring Queues" height="28" /></a>
 </p>
 
 ### 🧠 AI AGENT ENGINEERING
