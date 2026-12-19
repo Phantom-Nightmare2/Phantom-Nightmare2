@@ -18,7 +18,7 @@
     <td align="center" valign="middle"><a href="#core-programming-languages"><img src="./assets/python-sapphire-nameplate.png?v=f2241dee" alt="Python" width="197" /></a></td>
   </tr>
   <tr>
-    <td align="center" valign="top"><a href="#core-programming-languages"><img src="./assets/powershell-core-badge.svg" alt="PowerShell badge with official PowerShell logo" width="197" /></a></td>
+    <td align="center" valign="middle"><a href="#core-programming-languages"><img src="./assets/powershell-sapphire-nameplate.png?v=332ff8b8" alt="PowerShell" width="197" /></a></td>
     <td align="center" valign="top"><a href="#core-programming-languages"><img src="./assets/css-core-badge.svg" alt="CSS badge with blue CSS3 shield logo" width="170" /></a></td>
     <td align="center" valign="top"><a href="#core-programming-languages"><img src="./assets/html-core-badge.svg" alt="HTML — HTML5 Logo by W3C (CC BY 3.0)" title="HTML5 Logo by W3C — CC BY 3.0" width="170" /></a></td>
     <td align="center" valign="middle"><a href="#core-programming-languages"><img src="./assets/javascript-royal-gold-badge.webp" alt="JavaScript badge with original Phantom Nightmare royal gold JS crest" title="Original Phantom Nightmare JavaScript skill badge (unofficial)" width="245" height="70" /></a></td>
