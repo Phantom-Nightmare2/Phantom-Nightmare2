@@ -100,7 +100,7 @@
 <a href="#programming--data"><img src="./assets/programming-sqlite.svg" alt="SQLite" height="28" /></a>
 </p>
 
-### 💎 C LANGUAGE DEVELOPMENT
+### ❄️ C LANGUAGE DEVELOPMENT
 
 <p align="left">
 <picture><img src="./assets/c-development/gold-85e25ef7-1.png" alt="C High-Speed Processing" height="28" /></picture>
@@ -126,7 +126,7 @@
 <picture><img src="./assets/c-development/gold-f9fafeef-21.png" alt="Lock-Free MPMC Ring Queues" height="28" /></picture>
 </p>
 
-### 💎 C++ DEVELOPMENT
+### ❄️ C++ DEVELOPMENT
 
 <p align="left">
 <picture><img src="./assets/cpp-development/gold-a3f9bb4543.png" alt="SBO · Rule of Five · Exception Safety" height="28" /></picture>
