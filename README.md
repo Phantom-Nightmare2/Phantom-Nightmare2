@@ -103,27 +103,27 @@
 ### 💎 C LANGUAGE DEVELOPMENT
 
 <p align="left">
-<img src="./assets/c-development/skill-1.png" alt="C High-Speed Processing" height="28" />
-<img src="./assets/c-development/skill-2.png" alt="C Programming Object Development" height="28" />
-<img src="./assets/c-development/skill-3.png" alt="C System Development / CAD Software" height="28" />
-<img src="./assets/c-development/skill-4.png" alt="C Coordinate / Vector Calculations" height="28" />
-<img src="./assets/c-development/skill-5.png" alt="C Memory Handling" height="28" />
-<img src="./assets/c-development/skill-6.png" alt="C Array Processing" height="28" />
-<img src="./assets/c-development/skill-7.png" alt="C File I/O" height="28" />
-<img src="./assets/c-development/skill-8.png" alt="C Windows API Integration" height="28" />
-<img src="./assets/c-development/skill-9.png" alt="C Library Integration" height="28" />
-<img src="./assets/c-development/skill-10.png" alt="C Audio Source Development" height="28" />
-<img src="./assets/c-development/skill-11.png" alt="C Texture / Material Development" height="28" />
-<img src="./assets/c-development/skill-12.png" alt="Binary Frames · Varints &amp; CRC32" height="28" />
-<img src="./assets/c-development/skill-13.png" alt="Fixed-Pool Memory Allocation" height="28" />
-<img src="./assets/c-development/skill-14.png" alt="SPSC Rings · C11 Atomics" height="28" />
-<img src="./assets/c-development/skill-15.png" alt="Streaming UTF-8 · RFC 3629" height="28" />
-<img src="./assets/c-development/skill-16.png" alt="64-bit Math · Round to Even" height="28" />
-<img src="./assets/c-development/skill-17.png" alt="Crash-Safe File Transactions" height="28" />
-<img src="./assets/c-development/skill-18.png" alt="DAG Validation · Topological Sort" height="28" />
-<img src="./assets/c-development/skill-19.png" alt="Robin Hood Hashing · Deletion" height="28" />
-<img src="./assets/c-development/skill-20.png" alt="Streaming CSV Parsing" height="28" />
-<img src="./assets/c-development/skill-21.png" alt="Lock-Free MPMC Ring Queues" height="28" />
+<picture><img src="./assets/c-development/skill-1.png" alt="C High-Speed Processing" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-2.png" alt="C Programming Object Development" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-3.png" alt="C System Development / CAD Software" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-4.png" alt="C Coordinate / Vector Calculations" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-5.png" alt="C Memory Handling" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-6.png" alt="C Array Processing" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-7.png" alt="C File I/O" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-8.png" alt="C Windows API Integration" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-9.png" alt="C Library Integration" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-10.png" alt="C Audio Source Development" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-11.png" alt="C Texture / Material Development" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-12.png" alt="Binary Frames · Varints &amp; CRC32" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-13.png" alt="Fixed-Pool Memory Allocation" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-14.png" alt="SPSC Rings · C11 Atomics" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-15.png" alt="Streaming UTF-8 · RFC 3629" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-16.png" alt="64-bit Math · Round to Even" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-17.png" alt="Crash-Safe File Transactions" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-18.png" alt="DAG Validation · Topological Sort" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-19.png" alt="Robin Hood Hashing · Deletion" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-20.png" alt="Streaming CSV Parsing" height="28" /></picture>
+<picture><img src="./assets/c-development/skill-21.png" alt="Lock-Free MPMC Ring Queues" height="28" /></picture>
 </p>
 
 ### 🧠 AI AGENT ENGINEERING
