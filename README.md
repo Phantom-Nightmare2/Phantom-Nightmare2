@@ -162,6 +162,10 @@
 ## ❄️ DEVELOPMENT RECORDS
 
 - [AI Agent Code Tests — AI-Integration-Test](https://github.com/Phantom-Nightmare2/AI-Integration-Test)　|　[AI Agent List — AI-Agent-List-](https://github.com/Phantom-Nightmare2/AI-Agent-List-)
+## © PROGRAMMING LANGUAGE BADGES — COPYRIGHT & LICENSE
+
+The custom programming language badges on this profile are original designs by **Phantom-Nightmare2**. These designs are protected by copyright. Copying or distributing them requires prior permission from Phantom-Nightmare2 or a license that allows it.
+
 
 ---
 
