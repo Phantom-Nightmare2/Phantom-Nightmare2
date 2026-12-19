@@ -141,6 +141,21 @@
 <picture><img src="./assets/cpp-development/gold-f77dd29668.png" alt="Lock-Free Stacks · Hazard Pointers" height="28" /></picture>
 </p>
 
+### ❄️ C# DEVELOPMENT
+
+<p align="left">
+<picture><img src="./assets/csharp-development/gold-8e2fde741c.png" alt="ReadOnlySequence · CRC32 Frames" height="28" /></picture>
+<picture><img src="./assets/csharp-development/gold-0438f4bc12.png" alt="ArrayPool · Secure Buffer Handling" height="28" /></picture>
+<picture><img src="./assets/csharp-development/gold-1045c3072d.png" alt="Async FIFO · Keyed Concurrency" height="28" /></picture>
+<picture><img src="./assets/csharp-development/gold-5edd02bc6a.png" alt="Single-Flight Caching · TimeProvider" height="28" /></picture>
+<picture><img src="./assets/csharp-development/gold-18a0546c78.png" alt="ImmutableArray · Atomic CAS Updates" height="28" /></picture>
+<picture><img src="./assets/csharp-development/gold-ebc34f8ea9.png" alt="SafeHandle · Native Resource Lifetime" height="28" /></picture>
+<picture><img src="./assets/csharp-development/gold-473244a27a.png" alt="Utf8JsonReader · Stream Validation" height="28" /></picture>
+<picture><img src="./assets/csharp-development/gold-2f28729cca.png" alt="Crash-Safe Snapshots · Fault Injection" height="28" /></picture>
+<picture><img src="./assets/csharp-development/gold-ba830bdfa7.png" alt="DAG Editing · Topological Sort" height="28" /></picture>
+<picture><img src="./assets/csharp-development/gold-f84a9f062b.png" alt="Bounded MPMC · Interlocked &amp; Volatile" height="28" /></picture>
+</p>
+
 ### 🧠 AI AGENT ENGINEERING
 
 <p align="left">
