@@ -31,7 +31,7 @@
   </tr>
 </table>
 
-**Data & Configuration:** `JSON` · `XML` · `SQL (Basic)`
+**Data & Configuration:** `JSON` · `XML` · `SQL (Advanced)`
 
 </div>
 
