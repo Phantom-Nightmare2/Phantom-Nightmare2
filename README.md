@@ -37,7 +37,7 @@
 
 <div align="center">
 
-# 🏆 実績
+# <img src="./assets/achievements-sapphire-crown.png" width="36" height="36" align="absmiddle" alt="" /> 実績
 
 <sub>Microsoft Storeで公開したアプリ</sub>
 
