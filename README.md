@@ -334,6 +334,81 @@
 <picture><img src="./assets/python/gold-ae5e28597798.png" alt="tracemalloc" height="28" /></picture>
 </p>
 
+### ❄️ PowerShell言語
+
+<p align="left">
+<picture><img src="./assets/powershell/gold-bb8791fc8f6d.png" alt="Advanced Functions" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-517c116d059d.png" alt="Pipeline Input" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-2eaaad0f19dd.png" alt="Parameter Binding" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-939cbce35d33.png" alt="Begin / Process / End" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-83c3e78002d3.png" alt="PSCustomObject" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-1ed34d2ad33f.png" alt="Stream Separation" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-2585a8bd8841.png" alt="Non-Terminating Errors" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-b3e4c79a6822.png" alt="Culture-Invariant Parsing" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-8cafe45aded9.png" alt="ShouldProcess" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-01afbebe485a.png" alt="WhatIf" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-ee1ca10db7d8.png" alt="Confirm" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-eca2e24e2640.png" alt="Path Normalization" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-0b35760cf1b7.png" alt="Path Traversal Prevention" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-0f096747c319.png" alt="Reparse Point Checks" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-73422da8382d.png" alt="Scoped File Deletion" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-225aa7e04b6a.png" alt="Audit Records" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-aba9b5a90032.png" alt="Non-Seekable Streams" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-806d593d93e7.png" alt="Binary Frame Parsing" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-324181ec563e.png" alt="Canonical ULEB128" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-b1ac14a5091a.png" alt="Incremental CRC32" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-25c52e524d35.png" alt="Byte Array Handling" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-f73cc11c77fd.png" alt="Stream Offset Tracking" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-7691b286817e.png" alt="Arithmetic Parsing" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-f0a7b38ca7ae.png" alt="Tokenization" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-15afdd078f69.png" alt="Operator Precedence" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-dd38350b5a72.png" alt="BigInteger" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-087498683c7d.png" alt="Bit Length Limits" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-a8460ac6b9aa.png" alt="Expression Validation" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-27ba687bdad9.png" alt="RunspacePool" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-592c133af271.png" alt="Runspace Isolation" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-4cf49d090a6f.png" alt="BeginInvoke" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-115d03dac5b3.png" alt="EndInvoke" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-d7c96e18f778.png" alt="Bounded Parallelism" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-cd66541f6473.png" alt="Ordered Results" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-44bc47563446.png" alt="Error Stream Handling" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-f6690fa03c9b.png" alt="Resource Disposal" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-5f30fea3f9ae.png" alt="JsonDocument" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-04fce9f435b5.png" alt="JSON Schema Validation" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-da9c8d026c6f.png" alt="Duplicate Key Detection" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-7e5e2430ec85.png" alt="Case-Sensitive Keys" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-10cd56679bef.png" alt="Unicode Validation" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-3d96205c6dc6.png" alt="Numeric Token Validation" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-e835f6a968fa.png" alt="Nesting Limits" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-57288d854ed4.png" alt="NTFS File Locking" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-903e1933b8de.png" alt="Versioned State" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-ca47826f7019.png" alt="File.Replace" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-143105c5ad80.png" alt="SHA-256 Integrity Checks" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-d89d2e68f498.png" alt="Durable Flush" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-df560e8346e0.png" alt="Fault Injection" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-21079f64c0f9.png" alt="Process Contention" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-15e2ca332564.png" alt="Streaming CSV Parsing" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-cecc64b59286.png" alt="Incremental UTF-8 Decoding" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-5456389b3b2c.png" alt="Quoted Fields" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-ca2e3d193615.png" alt="Escaped Quotes" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-3e50ac6ecf9c.png" alt="CRLF Handling" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-2212e3581d1a.png" alt="Record Size Limits" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-0d3d19c1bf55.png" alt="Array Enumeration Control" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-d083741a8784.png" alt="ProcessStartInfo" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-1258002d455e.png" alt="ArgumentList" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-daecd462593b.png" alt="Async Output Capture" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-165ae7fccb9f.png" alt="Task.WaitAny" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-5547e0bdab14.png" alt="Output Limits" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-2999640187cf.png" alt="Process Timeouts" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-521cedecb15c.png" alt="Process Tree Cleanup" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-a0d7a307cb68.png" alt="Immutable Snapshots" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-1c7f453940cd.png" alt="Staging Directories" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-77c3c23e4bd9.png" alt="Manifest Validation" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-5bbf44167f6f.png" alt="Generation Checks" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-c2fbf618ce8d.png" alt="Atomic Pointer Swap" height="28" /></picture>
+<picture><img src="./assets/powershell/gold-48710c3f140a.png" alt="Multi-File Publication" height="28" /></picture>
+</p>
+
 ### 🧠 AI AGENT ENGINEERING
 
 <p align="left">
