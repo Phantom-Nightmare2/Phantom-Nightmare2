@@ -96,7 +96,7 @@
 <a href="#programming--data"><img src="./assets/programming-javascript.webp" alt="JavaScript" height="28" /></a>
 <a href="#programming--data"><img src="./assets/programming-json.png" alt="JSON" height="28" /></a>
 <a href="#programming--data"><img src="./assets/programming-xml.png" alt="XML" height="28" /></a>
-<a href="#programming--data"><img src="./assets/programming-sqlite.svg" alt="SQLite" height="28" /></a>
+<a href="#programming--data"><img src="./assets/programming-sqlite.png" alt="SQLite" height="28" /></a>
 </p>
 
 ### ❄️ C言語
