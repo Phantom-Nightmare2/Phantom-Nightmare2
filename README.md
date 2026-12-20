@@ -1003,10 +1003,10 @@ I personally ran the tests and reviewed the resulting code and behavior against 
 各スキルのバッジは、私が実施したテストの合格を示します。バッジの色で、どの難易度をクリアしたかが分かります。
 
 <p align="left">
-<picture><img src="./assets/difficulty/blue.png" alt="青色（下流）" height="32" /></picture>
-<picture><img src="./assets/difficulty/bronze.png" alt="ブロンズ（中流）" height="32" /></picture>
-<picture><img src="./assets/difficulty/silver.png" alt="銀色（上流）" height="32" /></picture>
-<picture><img src="./assets/difficulty/gold.png" alt="金色（地獄級）" height="32" /></picture>
+<picture><img src="./assets/difficulty/freyja-blue-1c4455ed.png" alt="青色（下流）" height="32" /></picture>
+<picture><img src="./assets/difficulty/freyja-bronze-d0e5c0db.png" alt="ブロンズ（中流）" height="32" /></picture>
+<picture><img src="./assets/difficulty/freyja-silver-b875b9c3.png" alt="銀色（上流）" height="32" /></picture>
+<picture><img src="./assets/difficulty/freyja-gold-ad71970e.png" alt="金色（地獄級）" height="32" /></picture>
 </p>
 
 ---
