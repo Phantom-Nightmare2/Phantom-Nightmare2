@@ -977,7 +977,13 @@
 
 ## ⚙️ DEVELOPMENT WORKFLOW
 
-`Research` → `Design` → `Implementation` → `Debugging` → `Functional Testing` → `MSIX Packaging` → `Microsoft Store Submission`
+<picture><img src="./assets/workflow/research.png" alt="Research" height="28" align="absmiddle" /></picture> → <picture><img src="./assets/workflow/design.png" alt="Design" height="28" align="absmiddle" /></picture> → <picture><img src="./assets/workflow/ai-design.png" alt="AI Design" height="28" align="absmiddle" /></picture> → <picture><img src="./assets/workflow/ai-agent-design.png" alt="AI Agent Design" height="28" align="absmiddle" /></picture> →
+
+<picture><img src="./assets/ai/gold-cf0dc2465580.png" alt="AI Agent Development" height="28" align="absmiddle" /></picture> → <picture><img src="./assets/workflow/agent-skill-development.png" alt="Agent Skill Development" height="28" align="absmiddle" /></picture> → <picture><img src="./assets/workflow/implementation.png" alt="Implementation" height="28" align="absmiddle" /></picture> →
+
+<picture><img src="./assets/app-tools/gold-57041c1da606.png" alt="Debugging" height="28" align="absmiddle" /></picture> → <picture><img src="./assets/app-tools/gold-cd522f176117.png" alt="Functional Testing" height="28" align="absmiddle" /></picture> →
+
+<picture><img src="./assets/app-tools/gold-1d585b584222.png" alt="MSIX Packaging" height="28" align="absmiddle" /></picture> → <picture><img src="./assets/app-tools/gold-f629f1dae3ac.png" alt="Microsoft Store Submission" height="28" align="absmiddle" /></picture>
 
 ## ❄️ DEVELOPMENT RECORDS
 
