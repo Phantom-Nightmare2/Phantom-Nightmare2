@@ -977,7 +977,7 @@
 
 ## ⚙️ DEVELOPMENT WORKFLOW
 
-<picture><img src="./assets/workflow/research.png" alt="Research" height="28" align="absmiddle" /></picture> → <picture><img src="./assets/workflow/design.png" alt="Design" height="28" align="absmiddle" /></picture> → <picture><img src="./assets/workflow/ai-design.png" alt="AI Design" height="28" align="absmiddle" /></picture> → <picture><img src="./assets/workflow/ai-agent-design.png" alt="AI Agent Design" height="28" align="absmiddle" /></picture> →
+<picture><img src="./assets/workflow/research.png" alt="Research" height="28" align="absmiddle" /></picture> → <picture><img src="./assets/workflow/design.png" alt="Design" height="28" align="absmiddle" /></picture> → <picture><img src="./assets/workflow/ai-architecture.png" alt="AI Architecture" height="28" align="absmiddle" /></picture> → <picture><img src="./assets/workflow/ai-agent-architecture.png" alt="AI Agent Architecture" height="28" align="absmiddle" /></picture> →
 
 <picture><img src="./assets/ai/gold-cf0dc2465580.png" alt="AI Agent Development" height="28" align="absmiddle" /></picture> → <picture><img src="./assets/workflow/agent-skill-development.png" alt="Agent Skill Development" height="28" align="absmiddle" /></picture> → <picture><img src="./assets/workflow/implementation.png" alt="Implementation" height="28" align="absmiddle" /></picture> →
 
