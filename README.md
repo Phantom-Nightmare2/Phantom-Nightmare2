@@ -998,6 +998,17 @@ This skill tree brings together my own software development skills and the capab
 
 I personally ran the tests and reviewed the resulting code and behavior against each task’s requirements. Each badge represents a specific technique I verified through that process. I include only what I could confirm from the results.
 
+### 👑 バッジの色とテストの難易度
+
+各スキルのバッジは、私が実施したテストの合格を示します。バッジの色で、どの難易度をクリアしたかが分かります。
+
+<p align="left">
+<picture><img src="./assets/difficulty/blue.png" alt="青色（下流）" height="32" /></picture>
+<picture><img src="./assets/difficulty/bronze.png" alt="ブロンズ（中流）" height="32" /></picture>
+<picture><img src="./assets/difficulty/silver.png" alt="銀色（上流）" height="32" /></picture>
+<picture><img src="./assets/difficulty/gold.png" alt="金色（地獄級）" height="32" /></picture>
+</p>
+
 ---
 
 <div align="center"><sub>PHANTOM NIGHTMARE · APPLICATION DEVELOPMENT × AI AGENT SYSTEMS</sub></div>
