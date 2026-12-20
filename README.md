@@ -31,7 +31,7 @@
   </tr>
 </table>
 
-**Data & Configuration:** `JSON` · `XML` · `SQL (Advanced)`
+**Data & Configuration:** <img src="./assets/programming-json.png" alt="JSON" height="28" align="absmiddle" /> <img src="./assets/programming-xml.png" alt="XML" height="28" align="absmiddle" /> <img src="./assets/programming-sqlite.png" alt="SQLite" height="28" align="absmiddle" />
 
 </div>
 
